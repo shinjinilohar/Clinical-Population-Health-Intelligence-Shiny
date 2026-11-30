@@ -1,0 +1,701 @@
+patient_id,age,gender,visit_date,admission_date,discharge_date,diagnosis_category,department,visit_type
+PT-55919,86,Female,2024-10-15,2024-10-15,2024-10-15,Asthma,Cardiology,Outpatient
+PT-93467,25,Female,2025-03-17,2025-03-17,2025-03-17,Chest Pain,General Medicine,Outpatient
+PT-93281,7,Female,2025-12-23,2025-12-23,2025-12-25,Acute Bronchitis,Orthopedics,Outpatient
+PT-83542,25,Male,2024-12-13,2024-12-13,2024-12-15,Chest Pain,Cardiology,Outpatient
+PT-15695,58,Female,2025-10-21,2025-10-21,2025-10-21,Asthma,General Medicine,Outpatient
+PT-59751,43,Female,2025-04-01,2025-04-01,2025-04-01,Chest Pain,Emergency,Emergency
+PT-65293,54,Female,2024-01-03,2024-01-03,2024-01-05,Chest Pain,General Medicine,Outpatient
+PT-87899,31,Male,2024-04-12,2024-04-12,2024-04-12,Fracture,General Medicine,Inpatient
+PT-30463,26,Male,2024-05-22,2024-05-22,2024-05-29,Fracture,Cardiology,Emergency
+PT-27357,43,Male,2025-03-30,2025-03-30,2025-03-30,Chest Pain,Cardiology,Outpatient
+PT-32056,57,Male,2025-11-18,2025-11-18,2025-11-19,Chest Pain,Cardiology,Inpatient
+PT-97684,79,Female,2025-06-24,2025-06-24,2025-06-24,Fracture,Pulmonology,Emergency
+PT-45391,24,Male,2024-05-29,2024-05-29,2024-05-30,Asthma,Pulmonology,Outpatient
+PT-71173,82,Female,2024-12-02,2024-12-02,2024-12-04,Asthma,General Medicine,Outpatient
+PT-81996,10,Female,2025-01-12,2025-01-12,2025-01-12,Asthma,General Medicine,Outpatient
+PT-88556,75,Female,2024-10-26,2024-10-26,2024-10-26,Hypertension,Pulmonology,Outpatient
+PT-29566,32,Female,2024-11-05,2024-11-05,2024-11-07,Type 2 Diabetes,Cardiology,Emergency
+PT-96493,11,Female,2025-08-03,2025-08-03,2025-08-03,Acute Bronchitis,Cardiology,Emergency
+PT-42817,76,Female,2024-09-24,2024-09-24,2024-09-25,Type 2 Diabetes,Emergency,Emergency
+PT-73315,28,Female,2025-06-17,2025-06-17,2025-06-19,Type 2 Diabetes,Cardiology,Outpatient
+PT-88447,83,Female,2024-07-06,2024-07-06,2024-07-06,Acute Bronchitis,Pulmonology,Inpatient
+PT-63619,66,Female,2024-11-24,2024-11-24,2024-11-27,Hypertension,Orthopedics,Inpatient
+PT-94851,84,Male,2025-03-26,2025-03-26,2025-03-26,Gastroenteritis,General Medicine,Inpatient
+PT-28491,59,Male,2025-05-02,2025-05-02,2025-05-02,Hypertension,Emergency,Outpatient
+PT-19772,61,Other,2024-07-30,2024-07-30,2024-07-31,Gastroenteritis,Cardiology,Inpatient
+PT-38488,69,Male,2025-02-09,2025-02-09,2025-02-11,Chest Pain,Cardiology,Emergency
+PT-93193,46,Female,2024-02-06,2024-02-06,2024-02-06,Type 2 Diabetes,General Medicine,Outpatient
+PT-25436,66,Female,2025-06-30,2025-06-30,2025-06-30,Asthma,Orthopedics,Inpatient
+PT-30191,61,Male,2025-10-19,2025-10-19,2025-10-19,Asthma,General Medicine,Outpatient
+PT-73083,7,Female,2024-01-03,2024-01-03,2024-01-03,Chest Pain,General Medicine,Inpatient
+PT-84071,24,Other,2025-10-10,2025-10-10,2025-10-10,Fracture,Orthopedics,Outpatient
+PT-98169,82,Female,2024-07-29,2024-07-29,2024-07-29,Acute Bronchitis,General Medicine,Outpatient
+PT-87257,10,Female,2024-01-13,2024-01-13,2024-01-13,Fracture,Pulmonology,Emergency
+PT-81919,49,Other,2025-02-05,2025-02-05,2025-02-05,Gastroenteritis,Orthopedics,Outpatient
+PT-13748,20,Male,2025-09-29,2025-09-29,2025-09-30,Asthma,Emergency,Outpatient
+PT-31459,80,Male,2025-05-07,2025-05-07,2025-05-09,Asthma,Orthopedics,Outpatient
+PT-31311,75,Male,2025-09-10,2025-09-10,2025-09-17,Type 2 Diabetes,Orthopedics,Outpatient
+PT-82199,17,Female,2024-08-15,2024-08-15,2024-08-16,Type 2 Diabetes,Cardiology,Emergency
+PT-60058,18,Male,2025-12-24,2025-12-24,2025-12-24,Gastroenteritis,Pulmonology,Emergency
+PT-10436,26,Female,2025-10-15,2025-10-15,2025-10-19,Acute Bronchitis,General Medicine,Inpatient
+PT-23752,51,Female,2025-12-25,2025-12-25,2025-12-25,Fracture,General Medicine,Inpatient
+PT-38263,33,Male,2024-08-30,2024-08-30,2024-09-04,Asthma,General Medicine,Emergency
+PT-25654,25,Female,2025-11-19,2025-11-19,2025-11-19,Type 2 Diabetes,General Medicine,Inpatient
+PT-13401,75,Male,2025-03-08,2025-03-08,2025-03-09,Gastroenteritis,General Medicine,Outpatient
+PT-66756,19,Female,2025-01-27,2025-01-27,2025-01-28,Acute Bronchitis,General Medicine,Outpatient
+PT-48290,61,Female,2025-11-06,2025-11-06,2025-11-06,Chest Pain,General Medicine,Outpatient
+PT-79111,24,Male,2024-12-11,2024-12-11,2024-12-11,Gastroenteritis,General Medicine,Outpatient
+PT-60503,84,Female,2025-08-02,2025-08-02,2025-08-03,Type 2 Diabetes,Emergency,Outpatient
+PT-62111,64,Female,2025-09-06,2025-09-06,2025-09-07,Asthma,Emergency,Outpatient
+PT-25660,38,Male,2025-08-07,2025-08-07,2025-08-08,Hypertension,General Medicine,Outpatient
+PT-80144,38,Female,2025-02-23,2025-02-23,2025-02-24,Chest Pain,Cardiology,Outpatient
+PT-87428,16,Female,2025-02-03,2025-02-03,2025-02-05,Fracture,Pulmonology,Outpatient
+PT-79994,49,Female,2024-07-03,2024-07-03,2024-07-03,Type 2 Diabetes,Orthopedics,Outpatient
+PT-80796,48,Female,2025-12-05,2025-12-05,2025-12-05,Chest Pain,Cardiology,Outpatient
+PT-53281,8,Female,2025-12-01,2025-12-01,2025-12-01,Gastroenteritis,Cardiology,Outpatient
+PT-72200,44,Female,2024-05-20,2024-05-20,2024-05-21,Chest Pain,Orthopedics,Inpatient
+PT-72451,82,Male,2024-01-24,2024-01-24,2024-01-24,Chest Pain,General Medicine,Outpatient
+PT-85215,8,Male,2025-03-21,2025-03-21,2025-03-21,Acute Bronchitis,General Medicine,Outpatient
+PT-48753,63,Female,2024-10-20,2024-10-20,2024-10-21,Acute Bronchitis,Pulmonology,Inpatient
+PT-83693,56,Male,2025-05-03,2025-05-03,2025-05-03,Asthma,General Medicine,Inpatient
+PT-23976,37,Female,2025-02-11,2025-02-11,2025-02-12,Type 2 Diabetes,General Medicine,Emergency
+PT-65972,51,Female,2025-01-24,2025-01-24,2025-01-24,Hypertension,General Medicine,Inpatient
+PT-13775,13,Male,2025-01-25,2025-01-25,2025-01-27,Acute Bronchitis,Pulmonology,Inpatient
+PT-42019,14,Male,2024-11-19,2024-11-19,2024-11-19,Type 2 Diabetes,Cardiology,Outpatient
+PT-94466,18,Male,2025-02-15,2025-02-15,2025-02-16,Fracture,Cardiology,Outpatient
+PT-71859,68,Female,2024-11-06,2024-11-06,2024-11-16,Chest Pain,Cardiology,Emergency
+PT-16686,64,Female,2024-01-02,2024-01-02,2024-01-04,Chest Pain,Orthopedics,Outpatient
+PT-22787,84,Male,2024-04-20,2024-04-20,2024-04-21,Asthma,Orthopedics,Outpatient
+PT-36556,10,Female,2024-09-25,2024-09-25,2024-09-25,Hypertension,Cardiology,Inpatient
+PT-23927,38,Male,2024-05-18,2024-05-18,2024-05-20,Fracture,Orthopedics,Emergency
+PT-62123,52,Female,2025-09-07,2025-09-07,2025-09-07,Asthma,General Medicine,Inpatient
+PT-79384,34,Male,2024-05-09,2024-05-09,2024-05-13,Fracture,Cardiology,Inpatient
+PT-93798,84,Male,2025-01-16,2025-01-16,2025-01-18,Type 2 Diabetes,Cardiology,Outpatient
+PT-52778,67,Male,2024-04-11,2024-04-11,2024-04-14,Asthma,Pulmonology,Outpatient
+PT-68867,30,Female,2024-03-02,2024-03-02,2024-03-04,Acute Bronchitis,Orthopedics,Inpatient
+PT-22119,48,Male,2024-12-19,2024-12-19,2024-12-19,Type 2 Diabetes,General Medicine,Outpatient
+PT-21950,51,Female,2024-06-19,2024-06-19,2024-06-20,Hypertension,Cardiology,Outpatient
+PT-55103,73,Female,2025-08-13,2025-08-13,2025-08-15,Asthma,General Medicine,Outpatient
+PT-12998,60,Male,2024-08-12,2024-08-12,2024-08-13,Acute Bronchitis,General Medicine,Outpatient
+PT-45557,74,Female,2024-01-26,2024-01-26,2024-01-26,Type 2 Diabetes,Orthopedics,Outpatient
+PT-56217,46,Female,2024-04-18,2024-04-18,2024-04-20,Chest Pain,Orthopedics,Inpatient
+PT-51981,46,Male,2024-04-11,2024-04-11,2024-04-11,Fracture,General Medicine,Emergency
+PT-28093,19,Male,2025-12-19,2025-12-19,2025-12-19,Type 2 Diabetes,General Medicine,Inpatient
+PT-58514,52,Female,2024-02-27,2024-02-27,2024-02-27,Hypertension,General Medicine,Outpatient
+PT-52386,8,Female,2024-08-07,2024-08-07,2024-08-11,Type 2 Diabetes,Cardiology,Outpatient
+PT-59391,69,Female,2025-11-05,2025-11-05,2025-11-06,Gastroenteritis,Orthopedics,Inpatient
+PT-49004,28,Male,2024-10-13,2024-10-13,2024-10-13,Chest Pain,General Medicine,Inpatient
+PT-10907,85,Male,2025-07-30,2025-07-30,2025-08-01,Chest Pain,General Medicine,Emergency
+PT-65803,47,Male,2025-09-07,2025-09-07,2025-09-07,Gastroenteritis,Cardiology,Inpatient
+PT-92314,15,Male,2025-03-02,2025-03-02,2025-03-04,Acute Bronchitis,General Medicine,Outpatient
+PT-72942,83,Female,2024-06-24,2024-06-24,2024-06-24,Gastroenteritis,Pulmonology,Emergency
+PT-78003,70,Female,2025-02-23,2025-02-23,2025-02-28,Chest Pain,Orthopedics,Outpatient
+PT-39212,13,Female,2024-08-01,2024-08-01,2024-08-01,Asthma,Cardiology,Outpatient
+PT-96867,19,Male,2024-02-21,2024-02-21,2024-02-26,Acute Bronchitis,General Medicine,Emergency
+PT-73828,33,Male,2024-11-20,2024-11-20,2024-11-20,Chest Pain,Orthopedics,Outpatient
+PT-76863,85,Male,2025-05-10,2025-05-10,2025-05-13,Fracture,Orthopedics,Inpatient
+PT-87326,22,Male,2024-04-08,2024-04-08,2024-04-08,Gastroenteritis,General Medicine,Emergency
+PT-65801,67,Female,2024-04-09,2024-04-09,2024-04-09,Gastroenteritis,Cardiology,Outpatient
+PT-84675,32,Male,2024-04-10,2024-04-10,2024-04-12,Gastroenteritis,General Medicine,Inpatient
+PT-14056,38,Male,2025-07-20,2025-07-20,2025-07-20,Chest Pain,Emergency,Inpatient
+PT-72567,19,Female,2025-03-20,2025-03-20,2025-03-20,Chest Pain,Emergency,Inpatient
+PT-59147,26,Male,2024-06-30,2024-06-30,2024-07-04,Acute Bronchitis,General Medicine,Outpatient
+PT-53079,30,Female,2024-07-23,2024-07-23,2024-07-23,Fracture,Orthopedics,Inpatient
+PT-22228,69,Male,2024-07-09,2024-07-09,2024-07-09,Chest Pain,Pulmonology,Outpatient
+PT-68612,11,Male,2025-06-15,2025-06-15,2025-06-15,Chest Pain,Pulmonology,Outpatient
+PT-26279,81,Female,2025-12-08,2025-12-08,2025-12-08,Chest Pain,General Medicine,Emergency
+PT-77235,48,Female,2024-10-16,2024-10-16,2024-10-16,Chest Pain,Cardiology,Outpatient
+PT-46047,45,Male,2024-01-24,2024-01-24,2024-01-26,Asthma,General Medicine,Inpatient
+PT-12274,73,Female,2025-01-31,2025-01-31,2025-02-05,Hypertension,Pulmonology,Inpatient
+PT-51411,50,Other,2024-05-10,2024-05-10,2024-05-10,Acute Bronchitis,General Medicine,Inpatient
+PT-73314,29,Female,2024-11-27,2024-11-27,2024-11-28,Chest Pain,General Medicine,Outpatient
+PT-85213,55,Female,2024-10-20,2024-10-20,2024-10-20,Chest Pain,Pulmonology,Outpatient
+PT-63294,41,Male,2024-06-07,2024-06-07,2024-06-08,Type 2 Diabetes,Cardiology,Emergency
+PT-77557,67,Male,2024-07-04,2024-07-04,2024-07-04,Type 2 Diabetes,General Medicine,Outpatient
+PT-40710,57,Female,2024-08-05,2024-08-05,2024-08-10,Asthma,General Medicine,Inpatient
+PT-39469,14,Female,2024-07-07,2024-07-07,2024-07-08,Type 2 Diabetes,Orthopedics,Outpatient
+PT-37797,84,Female,2025-12-16,2025-12-16,2025-12-17,Hypertension,General Medicine,Outpatient
+PT-47242,79,Female,2025-02-06,2025-02-06,2025-02-13,Acute Bronchitis,General Medicine,Emergency
+PT-81701,35,Female,2024-04-24,2024-04-24,2024-04-25,Acute Bronchitis,Pulmonology,Outpatient
+PT-30945,75,Male,2024-09-20,2024-09-20,2024-09-20,Hypertension,Cardiology,Outpatient
+PT-53543,63,Other,2025-02-21,2025-02-21,2025-02-28,Chest Pain,Orthopedics,Emergency
+PT-52238,62,Female,2024-09-28,2024-09-28,2024-09-29,Gastroenteritis,General Medicine,Outpatient
+PT-93038,65,Female,2025-10-23,2025-10-23,2025-10-24,Fracture,Cardiology,Outpatient
+PT-35287,69,Female,2024-01-29,2024-01-29,2024-02-02,Type 2 Diabetes,General Medicine,Inpatient
+PT-49451,36,Male,2024-08-15,2024-08-15,2024-08-15,Acute Bronchitis,Orthopedics,Inpatient
+PT-67291,27,Female,2025-10-25,2025-10-25,2025-10-25,Type 2 Diabetes,Pulmonology,Outpatient
+PT-62182,8,Male,2024-07-10,2024-07-10,2024-07-10,Acute Bronchitis,Orthopedics,Outpatient
+PT-12265,57,Male,2025-12-29,2025-12-29,2025-12-29,Chest Pain,Orthopedics,Outpatient
+PT-53711,14,Male,2024-03-02,2024-03-02,2024-03-12,Chest Pain,General Medicine,Inpatient
+PT-63330,65,Male,2024-12-17,2024-12-17,2024-12-18,Chest Pain,Cardiology,Outpatient
+PT-44435,47,Female,2025-09-14,2025-09-14,2025-09-16,Fracture,Pulmonology,Emergency
+PT-65992,6,Female,2025-09-19,2025-09-19,2025-09-20,Hypertension,Pulmonology,Outpatient
+PT-86671,20,Female,2025-09-20,2025-09-20,2025-09-20,Type 2 Diabetes,Cardiology,Outpatient
+PT-14750,43,Female,2024-06-25,2024-06-25,2024-06-25,Acute Bronchitis,Orthopedics,Outpatient
+PT-62607,70,Male,2025-09-14,2025-09-14,2025-09-14,Gastroenteritis,Cardiology,Outpatient
+PT-12100,15,Male,2024-06-09,2024-06-09,2024-06-09,Hypertension,General Medicine,Inpatient
+PT-13469,68,Female,2025-07-29,2025-07-29,2025-08-02,Chest Pain,General Medicine,Outpatient
+PT-93887,16,Female,2024-08-05,2024-08-05,2024-08-12,Chest Pain,Pulmonology,Outpatient
+PT-32449,72,Male,2024-12-11,2024-12-11,2024-12-12,Fracture,Cardiology,Inpatient
+PT-49316,85,Male,2024-01-15,2024-01-15,2024-01-22,Type 2 Diabetes,Pulmonology,Outpatient
+PT-80460,21,Male,2024-08-05,2024-08-05,2024-08-06,Hypertension,General Medicine,Emergency
+PT-29247,35,Male,2025-08-04,2025-08-04,2025-08-07,Acute Bronchitis,Cardiology,Inpatient
+PT-74882,67,Female,2024-03-12,2024-03-12,2024-03-13,Type 2 Diabetes,Emergency,Inpatient
+PT-85037,67,Male,2024-12-28,2024-12-28,2024-12-29,Asthma,General Medicine,Inpatient
+PT-91724,47,Male,2025-10-24,2025-10-24,2025-10-27,Asthma,General Medicine,Outpatient
+PT-65605,15,Female,2024-04-26,2024-04-26,2024-04-27,Gastroenteritis,Orthopedics,Outpatient
+PT-38043,53,Female,2024-03-14,2024-03-14,2024-03-16,Type 2 Diabetes,Cardiology,Inpatient
+PT-67384,38,Female,2025-05-28,2025-05-28,2025-05-29,Chest Pain,Cardiology,Inpatient
+PT-71659,57,Female,2025-08-03,2025-08-03,2025-08-03,Hypertension,General Medicine,Inpatient
+PT-77480,29,Male,2025-02-10,2025-02-10,2025-02-11,Type 2 Diabetes,Cardiology,Inpatient
+PT-67124,83,Male,2024-10-25,2024-10-25,2024-10-26,Chest Pain,General Medicine,Outpatient
+PT-41742,76,Male,2024-01-12,2024-01-12,2024-01-15,Gastroenteritis,General Medicine,Outpatient
+PT-23990,24,Female,2025-10-13,2025-10-13,2025-10-14,Acute Bronchitis,Cardiology,Inpatient
+PT-33177,80,Female,2024-12-23,2024-12-23,2024-12-27,Fracture,Cardiology,Inpatient
+PT-39821,86,Female,2025-12-21,2025-12-21,2025-12-22,Chest Pain,General Medicine,Inpatient
+PT-46404,76,Male,2025-01-04,2025-01-04,2025-01-04,Chest Pain,Orthopedics,Outpatient
+PT-68155,28,Male,2025-10-22,2025-10-22,2025-10-23,Fracture,General Medicine,Inpatient
+PT-81236,63,Male,2024-08-05,2024-08-05,2024-08-07,Type 2 Diabetes,Orthopedics,Outpatient
+PT-79316,53,Female,2025-07-01,2025-07-01,2025-07-02,Chest Pain,Pulmonology,Outpatient
+PT-53492,81,Female,2025-09-21,2025-09-21,2025-09-24,Acute Bronchitis,Orthopedics,Emergency
+PT-72525,68,Male,2025-09-21,2025-09-21,2025-09-21,Acute Bronchitis,Orthopedics,Outpatient
+PT-61470,63,Female,2024-08-04,2024-08-04,2024-08-07,Fracture,General Medicine,Outpatient
+PT-68780,33,Female,2024-05-28,2024-05-28,2024-05-29,Gastroenteritis,General Medicine,Outpatient
+PT-13159,52,Female,2024-08-31,2024-08-31,2024-09-01,Type 2 Diabetes,Emergency,Emergency
+PT-55614,45,Female,2025-03-31,2025-03-31,2025-03-31,Fracture,General Medicine,Inpatient
+PT-10144,68,Female,2025-05-27,2025-05-27,2025-05-28,Type 2 Diabetes,Cardiology,Outpatient
+PT-88790,51,Male,2024-02-02,2024-02-02,2024-02-02,Acute Bronchitis,General Medicine,Outpatient
+PT-64727,27,Male,2024-01-29,2024-01-29,2024-01-29,Gastroenteritis,Orthopedics,Inpatient
+PT-65392,11,Other,2025-05-22,2025-05-22,2025-05-22,Acute Bronchitis,Cardiology,Outpatient
+PT-45962,15,Male,2024-02-27,2024-02-27,2024-02-29,Chest Pain,General Medicine,Outpatient
+PT-57339,66,Male,2024-02-13,2024-02-13,2024-02-16,Acute Bronchitis,Orthopedics,Outpatient
+PT-80642,20,Male,2024-07-21,2024-07-21,2024-07-23,Asthma,General Medicine,Emergency
+PT-20727,36,Female,2024-12-08,2024-12-08,2024-12-08,Fracture,Cardiology,Inpatient
+PT-74493,28,Male,2025-06-21,2025-06-21,2025-06-22,Type 2 Diabetes,General Medicine,Outpatient
+PT-64348,21,Female,2025-11-17,2025-11-17,2025-11-17,Gastroenteritis,Pulmonology,Inpatient
+PT-81912,31,Female,2025-06-09,2025-06-09,2025-06-09,Type 2 Diabetes,Cardiology,Outpatient
+PT-82337,20,Female,2024-12-20,2024-12-20,2024-12-24,Gastroenteritis,Cardiology,Inpatient
+PT-40681,47,Female,2024-02-23,2024-02-23,2024-02-24,Asthma,Pulmonology,Outpatient
+PT-26130,70,Female,2024-06-16,2024-06-16,2024-06-16,Acute Bronchitis,Orthopedics,Inpatient
+PT-39746,26,Female,2024-12-04,2024-12-04,2024-12-05,Fracture,Cardiology,Outpatient
+PT-85864,39,Male,2024-01-17,2024-01-17,2024-01-19,Acute Bronchitis,General Medicine,Outpatient
+PT-10591,31,Male,2024-12-13,2024-12-13,2024-12-13,Fracture,Pulmonology,Emergency
+PT-69897,86,Female,2024-05-14,2024-05-14,2024-05-16,Chest Pain,Pulmonology,Outpatient
+PT-44653,84,Female,2025-06-15,2025-06-15,2025-06-16,Acute Bronchitis,Cardiology,Outpatient
+PT-21782,34,Male,2024-12-09,2024-12-09,2024-12-14,Fracture,General Medicine,Outpatient
+PT-98412,68,Male,2025-04-07,2025-04-07,2025-04-08,Fracture,Pulmonology,Outpatient
+PT-51514,35,Male,2025-09-26,2025-09-26,2025-09-28,Hypertension,General Medicine,Inpatient
+PT-75558,78,Female,2025-04-18,2025-04-18,2025-04-20,Gastroenteritis,Orthopedics,Outpatient
+PT-52361,47,Female,2025-12-14,2025-12-14,2025-12-14,Type 2 Diabetes,General Medicine,Inpatient
+PT-75392,18,Female,2024-11-07,2024-11-07,2024-11-09,Fracture,Orthopedics,Outpatient
+PT-83620,32,Other,2024-09-09,2024-09-09,2024-09-09,Asthma,Cardiology,Inpatient
+PT-55977,81,Male,2025-12-16,2025-12-16,2025-12-17,Type 2 Diabetes,Emergency,Outpatient
+PT-58054,5,Male,2024-07-26,2024-07-26,2024-07-27,Chest Pain,Cardiology,Inpatient
+PT-55127,73,Male,2025-01-17,2025-01-17,2025-01-18,Fracture,Cardiology,Inpatient
+PT-62731,57,Male,2024-01-24,2024-01-24,2024-01-24,Chest Pain,Pulmonology,Inpatient
+PT-93912,28,Female,2024-09-20,2024-09-20,2024-09-21,Fracture,Orthopedics,Outpatient
+PT-39405,19,Female,2025-07-16,2025-07-16,2025-07-20,Fracture,Cardiology,Outpatient
+PT-90064,30,Male,2024-10-02,2024-10-02,2024-10-03,Fracture,Cardiology,Outpatient
+PT-63100,23,Other,2024-02-28,2024-02-28,2024-03-01,Gastroenteritis,Cardiology,Inpatient
+PT-49487,21,Female,2025-01-08,2025-01-08,2025-01-08,Type 2 Diabetes,Pulmonology,Inpatient
+PT-44280,67,Male,2024-05-22,2024-05-22,2024-05-22,Chest Pain,Orthopedics,Outpatient
+PT-18551,30,Female,2024-05-29,2024-05-29,2024-05-29,Gastroenteritis,General Medicine,Outpatient
+PT-44214,84,Female,2025-12-23,2025-12-23,2025-12-23,Chest Pain,Orthopedics,Emergency
+PT-86660,43,Female,2024-06-02,2024-06-02,2024-06-03,Type 2 Diabetes,Orthopedics,Outpatient
+PT-38835,70,Female,2024-11-23,2024-11-23,2024-11-28,Chest Pain,Cardiology,Outpatient
+PT-25583,52,Male,2025-12-05,2025-12-05,2025-12-07,Type 2 Diabetes,General Medicine,Inpatient
+PT-91995,55,Female,2024-04-11,2024-04-11,2024-04-11,Gastroenteritis,General Medicine,Outpatient
+PT-87644,68,Male,2024-12-31,2024-12-31,2024-12-31,Chest Pain,Orthopedics,Inpatient
+PT-57311,19,Male,2024-04-21,2024-04-21,2024-04-21,Gastroenteritis,Cardiology,Outpatient
+PT-44161,68,Male,2025-11-21,2025-11-21,2025-11-22,Type 2 Diabetes,Orthopedics,Inpatient
+PT-13890,19,Female,2024-07-11,2024-07-11,2024-07-14,Acute Bronchitis,Emergency,Inpatient
+PT-56831,58,Male,2024-12-18,2024-12-18,2024-12-18,Chest Pain,Cardiology,Outpatient
+PT-81781,73,Female,2025-09-26,2025-09-26,2025-09-27,Chest Pain,Orthopedics,Outpatient
+PT-86134,12,Male,2025-04-14,2025-04-14,2025-04-15,Asthma,Cardiology,Inpatient
+PT-39306,71,Male,2025-10-31,2025-10-31,2025-11-02,Acute Bronchitis,Orthopedics,Outpatient
+PT-13621,66,Male,2024-07-22,2024-07-22,2024-07-26,Gastroenteritis,Orthopedics,Outpatient
+PT-72905,7,Male,2024-01-12,2024-01-12,2024-01-12,Type 2 Diabetes,Orthopedics,Inpatient
+PT-48947,20,Female,2025-11-28,2025-11-28,2025-11-28,Asthma,Orthopedics,Outpatient
+PT-51770,85,Female,2025-01-05,2025-01-05,2025-01-10,Type 2 Diabetes,Pulmonology,Outpatient
+PT-19331,52,Male,2024-03-20,2024-03-20,2024-03-25,Hypertension,General Medicine,Outpatient
+PT-46709,80,Male,2025-12-05,2025-12-05,2025-12-05,Fracture,General Medicine,Outpatient
+PT-50044,22,Female,2024-10-26,2024-10-26,2024-10-26,Fracture,Pulmonology,Outpatient
+PT-16321,13,Male,2025-09-07,2025-09-07,2025-09-09,Fracture,Orthopedics,Inpatient
+PT-68015,57,Male,2025-09-13,2025-09-13,2025-09-13,Acute Bronchitis,Emergency,Outpatient
+PT-64357,20,Female,2025-04-15,2025-04-15,2025-04-20,Asthma,General Medicine,Outpatient
+PT-23827,22,Other,2025-11-18,2025-11-18,2025-11-18,Type 2 Diabetes,Orthopedics,Outpatient
+PT-22599,39,Male,2025-05-27,2025-05-27,2025-05-27,Asthma,Emergency,Emergency
+PT-20461,29,Male,2024-07-10,2024-07-10,2024-07-10,Type 2 Diabetes,General Medicine,Outpatient
+PT-35054,28,Male,2025-12-27,2025-12-27,2025-12-30,Asthma,Emergency,Inpatient
+PT-88435,51,Female,2025-01-09,2025-01-09,2025-01-09,Asthma,Cardiology,Outpatient
+PT-33902,60,Male,2025-11-27,2025-11-27,2025-11-29,Type 2 Diabetes,General Medicine,Inpatient
+PT-49783,30,Male,2025-08-02,2025-08-02,2025-08-03,Chest Pain,General Medicine,Outpatient
+PT-28165,69,Female,2024-02-20,2024-02-20,2024-02-20,Type 2 Diabetes,General Medicine,Outpatient
+PT-59397,61,Male,2024-11-29,2024-11-29,2024-12-03,Type 2 Diabetes,General Medicine,Emergency
+PT-97799,23,Female,2025-04-27,2025-04-27,2025-05-07,Hypertension,Orthopedics,Outpatient
+PT-90452,37,Female,2025-09-30,2025-09-30,2025-10-01,Chest Pain,Pulmonology,Outpatient
+PT-97441,36,Male,2024-10-18,2024-10-18,2024-10-18,Acute Bronchitis,General Medicine,Outpatient
+PT-51362,79,Female,2024-10-24,2024-10-24,2024-10-24,Chest Pain,General Medicine,Outpatient
+PT-26828,17,Male,2024-02-22,2024-02-22,2024-02-22,Type 2 Diabetes,General Medicine,Emergency
+PT-82274,21,Female,2024-02-23,2024-02-23,2024-02-23,Chest Pain,Cardiology,Emergency
+PT-46487,55,Female,2025-07-15,2025-07-15,2025-07-19,Chest Pain,Pulmonology,Inpatient
+PT-68947,41,Other,2024-12-11,2024-12-11,2024-12-12,Type 2 Diabetes,Emergency,Emergency
+PT-11788,82,Male,2024-11-12,2024-11-12,2024-11-12,Chest Pain,Pulmonology,Inpatient
+PT-57692,65,Male,2025-01-15,2025-01-15,2025-01-16,Type 2 Diabetes,Cardiology,Outpatient
+PT-35593,12,Male,2025-08-02,2025-08-02,2025-08-02,Chest Pain,General Medicine,Emergency
+PT-68487,82,Female,2025-06-13,2025-06-13,2025-06-13,Type 2 Diabetes,General Medicine,Emergency
+PT-34005,77,Female,2025-06-07,2025-06-07,2025-06-10,Gastroenteritis,General Medicine,Outpatient
+PT-64261,39,Male,2024-08-17,2024-08-17,2024-08-18,Type 2 Diabetes,Cardiology,Outpatient
+PT-48971,9,Female,2024-08-19,2024-08-19,2024-08-23,Type 2 Diabetes,Cardiology,Emergency
+PT-80134,42,Male,2025-02-05,2025-02-05,2025-02-05,Acute Bronchitis,Orthopedics,Outpatient
+PT-55509,84,Male,2024-12-30,2024-12-30,2024-12-30,Fracture,General Medicine,Outpatient
+PT-26373,47,Female,2024-04-16,2024-04-16,2024-04-19,Asthma,Cardiology,Inpatient
+PT-33928,87,Male,2025-05-22,2025-05-22,2025-05-23,Asthma,General Medicine,Outpatient
+PT-75049,16,Male,2025-01-29,2025-01-29,2025-01-30,Type 2 Diabetes,Orthopedics,Inpatient
+PT-53726,36,Male,2024-07-05,2024-07-05,2024-07-05,Fracture,Emergency,Outpatient
+PT-36588,71,Male,2025-09-11,2025-09-11,2025-09-12,Fracture,General Medicine,Outpatient
+PT-71321,18,Male,2024-04-06,2024-04-06,2024-04-11,Type 2 Diabetes,Pulmonology,Inpatient
+PT-65211,61,Male,2025-12-18,2025-12-18,2025-12-19,Hypertension,Pulmonology,Outpatient
+PT-31524,71,Male,2024-12-27,2024-12-27,2024-12-29,Fracture,Cardiology,Inpatient
+PT-64994,21,Male,2024-08-29,2024-08-29,2024-08-31,Chest Pain,Pulmonology,Inpatient
+PT-14254,68,Male,2024-04-13,2024-04-13,2024-04-16,Gastroenteritis,General Medicine,Emergency
+PT-19987,48,Male,2024-11-14,2024-11-14,2024-11-14,Gastroenteritis,Cardiology,Inpatient
+PT-92350,51,Male,2024-12-08,2024-12-08,2024-12-08,Chest Pain,Cardiology,Outpatient
+PT-11821,55,Female,2025-06-07,2025-06-07,2025-06-08,Chest Pain,Pulmonology,Emergency
+PT-97024,42,Female,2025-11-30,2025-11-30,2025-12-01,Hypertension,General Medicine,Outpatient
+PT-69931,81,Male,2024-10-17,2024-10-17,2024-10-19,Fracture,General Medicine,Inpatient
+PT-27351,55,Female,2025-05-03,2025-05-03,2025-05-03,Gastroenteritis,Emergency,Emergency
+PT-30718,58,Male,2024-06-20,2024-06-20,2024-06-23,Chest Pain,Emergency,Outpatient
+PT-26990,11,Male,2024-05-18,2024-05-18,2024-05-19,Fracture,Emergency,Outpatient
+PT-35702,6,Male,2024-03-06,2024-03-06,2024-03-06,Asthma,Cardiology,Inpatient
+PT-10697,21,Male,2025-03-26,2025-03-26,2025-03-27,Chest Pain,General Medicine,Outpatient
+PT-74029,40,Male,2024-09-05,2024-09-05,2024-09-05,Chest Pain,Cardiology,Emergency
+PT-74902,26,Female,2025-06-23,2025-06-23,2025-06-24,Asthma,General Medicine,Outpatient
+PT-21574,38,Female,2024-12-14,2024-12-14,2024-12-18,Gastroenteritis,General Medicine,Outpatient
+PT-24383,72,Male,2024-11-09,2024-11-09,2024-11-14,Hypertension,Cardiology,Outpatient
+PT-52630,49,Male,2025-10-11,2025-10-11,2025-10-11,Hypertension,Cardiology,Outpatient
+PT-19313,67,Female,2025-02-10,2025-02-10,2025-02-10,Type 2 Diabetes,Orthopedics,Emergency
+PT-92357,41,Male,2024-07-12,2024-07-12,2024-07-14,Asthma,Cardiology,Outpatient
+PT-70076,48,Female,2024-10-17,2024-10-17,2024-10-18,Fracture,Orthopedics,Outpatient
+PT-22002,87,Male,2025-06-22,2025-06-22,2025-06-22,Fracture,Emergency,Outpatient
+PT-38327,16,Male,2025-01-08,2025-01-08,2025-01-08,Type 2 Diabetes,Pulmonology,Inpatient
+PT-94464,17,Male,2024-04-11,2024-04-11,2024-04-12,Chest Pain,Cardiology,Inpatient
+PT-37262,11,Female,2024-06-14,2024-06-14,2024-06-16,Type 2 Diabetes,Emergency,Outpatient
+PT-99690,69,Male,2024-04-03,2024-04-03,2024-04-04,Chest Pain,Cardiology,Outpatient
+PT-86174,20,Male,2024-05-19,2024-05-19,2024-05-19,Gastroenteritis,Cardiology,Inpatient
+PT-77696,23,Female,2024-01-09,2024-01-09,2024-01-12,Hypertension,Pulmonology,Outpatient
+PT-50852,11,Female,2024-04-18,2024-04-18,2024-04-20,Acute Bronchitis,Pulmonology,Outpatient
+PT-42769,34,Female,2024-08-10,2024-08-10,2024-08-12,Asthma,Cardiology,Inpatient
+PT-47273,16,Female,2025-10-16,2025-10-16,2025-10-16,Type 2 Diabetes,General Medicine,Outpatient
+PT-56125,53,Male,2024-06-27,2024-06-27,2024-06-28,Asthma,Cardiology,Outpatient
+PT-75120,29,Male,2024-03-18,2024-03-18,2024-03-18,Hypertension,Orthopedics,Inpatient
+PT-65200,55,Female,2024-12-07,2024-12-07,2024-12-10,Chest Pain,Pulmonology,Outpatient
+PT-38063,58,Male,2025-04-14,2025-04-14,2025-04-14,Fracture,General Medicine,Inpatient
+PT-67513,42,Male,2024-05-24,2024-05-24,2024-05-25,Asthma,Cardiology,Outpatient
+PT-74234,82,Female,2024-01-20,2024-01-20,2024-01-30,Hypertension,Orthopedics,Inpatient
+PT-65887,52,Female,2024-01-02,2024-01-02,2024-01-03,Fracture,Cardiology,Outpatient
+PT-40742,74,Male,2024-05-15,2024-05-15,2024-05-15,Chest Pain,Cardiology,Emergency
+PT-11374,62,Female,2025-12-01,2025-12-01,2025-12-06,Chest Pain,General Medicine,Outpatient
+PT-40183,47,Male,2024-12-11,2024-12-11,2024-12-12,Fracture,General Medicine,Emergency
+PT-50088,69,Male,2025-05-28,2025-05-28,2025-05-30,Asthma,Pulmonology,Inpatient
+PT-84025,27,Female,2025-11-15,2025-11-15,2025-11-20,Type 2 Diabetes,Cardiology,Outpatient
+PT-47540,53,Female,2024-05-26,2024-05-26,2024-05-27,Chest Pain,Orthopedics,Inpatient
+PT-68015,79,Male,2025-11-26,2025-11-26,2025-11-27,Gastroenteritis,General Medicine,Inpatient
+PT-87584,23,Male,2024-06-21,2024-06-21,2024-06-26,Chest Pain,Pulmonology,Inpatient
+PT-50279,47,Female,2024-06-03,2024-06-03,2024-06-06,Asthma,Orthopedics,Outpatient
+PT-88998,84,Male,2024-06-15,2024-06-15,2024-06-19,Chest Pain,General Medicine,Outpatient
+PT-81550,60,Female,2024-04-03,2024-04-03,2024-04-04,Type 2 Diabetes,General Medicine,Emergency
+PT-81495,70,Female,2024-03-22,2024-03-22,2024-03-23,Fracture,General Medicine,Outpatient
+PT-82201,43,Female,2025-05-07,2025-05-07,2025-05-09,Chest Pain,Pulmonology,Emergency
+PT-65511,34,Female,2025-06-04,2025-06-04,2025-06-06,Chest Pain,General Medicine,Inpatient
+PT-63471,43,Male,2024-01-17,2024-01-17,2024-01-18,Chest Pain,General Medicine,Outpatient
+PT-78473,39,Female,2025-04-04,2025-04-04,2025-04-07,Type 2 Diabetes,Pulmonology,Emergency
+PT-13943,78,Male,2024-12-12,2024-12-12,2024-12-12,Fracture,Orthopedics,Emergency
+PT-99792,30,Male,2024-06-27,2024-06-27,2024-06-28,Fracture,Orthopedics,Inpatient
+PT-16334,25,Male,2025-11-30,2025-11-30,2025-12-02,Fracture,Cardiology,Inpatient
+PT-44892,17,Male,2024-08-17,2024-08-17,2024-08-21,Chest Pain,General Medicine,Emergency
+PT-71533,20,Male,2024-10-11,2024-10-11,2024-10-12,Asthma,General Medicine,Emergency
+PT-56035,67,Male,2024-12-21,2024-12-21,2024-12-23,Acute Bronchitis,Cardiology,Outpatient
+PT-53231,26,Female,2025-06-08,2025-06-08,2025-06-09,Type 2 Diabetes,General Medicine,Emergency
+PT-56063,42,Male,2025-02-19,2025-02-19,2025-02-21,Acute Bronchitis,Cardiology,Emergency
+PT-73487,43,Male,2024-09-25,2024-09-25,2024-10-02,Chest Pain,Pulmonology,Outpatient
+PT-40404,22,Male,2025-11-01,2025-11-01,2025-11-01,Type 2 Diabetes,General Medicine,Emergency
+PT-53461,33,Female,2025-11-14,2025-11-14,2025-11-16,Asthma,General Medicine,Inpatient
+PT-85629,74,Male,2025-02-05,2025-02-05,2025-02-06,Asthma,Cardiology,Inpatient
+PT-44235,17,Female,2025-07-10,2025-07-10,2025-07-11,Chest Pain,Cardiology,Outpatient
+PT-66372,82,Female,2025-03-01,2025-03-01,2025-03-02,Gastroenteritis,Emergency,Emergency
+PT-30999,69,Female,2025-11-03,2025-11-03,2025-11-03,Chest Pain,General Medicine,Inpatient
+PT-42762,42,Male,2025-08-13,2025-08-13,2025-08-13,Chest Pain,General Medicine,Emergency
+PT-62081,70,Male,2025-01-02,2025-01-02,2025-01-05,Gastroenteritis,Emergency,Emergency
+PT-73561,48,Male,2025-10-08,2025-10-08,2025-10-10,Gastroenteritis,Orthopedics,Outpatient
+PT-23142,77,Male,2024-02-20,2024-02-20,2024-02-20,Acute Bronchitis,Pulmonology,Outpatient
+PT-68929,73,Female,2025-03-06,2025-03-06,2025-03-06,Gastroenteritis,General Medicine,Emergency
+PT-11766,10,Female,2024-02-14,2024-02-14,2024-02-14,Hypertension,Pulmonology,Emergency
+PT-55209,12,Male,2025-12-20,2025-12-20,2025-12-22,Asthma,General Medicine,Emergency
+PT-30264,59,Male,2025-11-02,2025-11-02,2025-11-03,Acute Bronchitis,Emergency,Outpatient
+PT-91937,78,Male,2024-04-19,2024-04-19,2024-04-19,Type 2 Diabetes,Cardiology,Inpatient
+PT-90876,29,Male,2024-02-17,2024-02-17,2024-02-17,Chest Pain,Cardiology,Outpatient
+PT-43440,51,Male,2025-10-22,2025-10-22,2025-10-22,Acute Bronchitis,Emergency,Outpatient
+PT-78819,42,Male,2024-01-30,2024-01-30,2024-01-30,Chest Pain,General Medicine,Outpatient
+PT-63626,20,Male,2025-03-28,2025-03-28,2025-04-02,Asthma,Pulmonology,Inpatient
+PT-23153,83,Female,2025-05-10,2025-05-10,2025-05-12,Asthma,General Medicine,Emergency
+PT-46583,77,Female,2024-09-08,2024-09-08,2024-09-08,Acute Bronchitis,Emergency,Outpatient
+PT-20139,58,Male,2025-04-15,2025-04-15,2025-04-15,Type 2 Diabetes,General Medicine,Emergency
+PT-38079,22,Female,2024-03-10,2024-03-10,2024-03-10,Hypertension,Orthopedics,Emergency
+PT-39709,20,Male,2024-09-30,2024-09-30,2024-09-30,Type 2 Diabetes,Cardiology,Outpatient
+PT-99798,20,Male,2024-04-19,2024-04-19,2024-04-23,Acute Bronchitis,Orthopedics,Inpatient
+PT-17439,47,Male,2024-01-05,2024-01-05,2024-01-05,Acute Bronchitis,Cardiology,Outpatient
+PT-84972,11,Female,2024-12-05,2024-12-05,2024-12-07,Acute Bronchitis,Cardiology,Outpatient
+PT-18594,17,Male,2024-10-27,2024-10-27,2024-10-29,Hypertension,Orthopedics,Outpatient
+PT-60398,33,Male,2024-01-08,2024-01-08,2024-01-09,Chest Pain,General Medicine,Inpatient
+PT-24316,28,Female,2025-12-04,2025-12-04,2025-12-04,Hypertension,Pulmonology,Outpatient
+PT-22792,81,Male,2025-03-12,2025-03-12,2025-03-17,Type 2 Diabetes,General Medicine,Inpatient
+PT-63893,13,Female,2025-08-05,2025-08-05,2025-08-05,Chest Pain,General Medicine,Inpatient
+PT-62270,15,Female,2024-08-22,2024-08-22,2024-08-27,Gastroenteritis,General Medicine,Outpatient
+PT-61411,46,Male,2024-10-21,2024-10-21,2024-10-22,Gastroenteritis,Emergency,Emergency
+PT-37035,60,Female,2024-11-15,2024-11-15,2024-11-16,Asthma,General Medicine,Inpatient
+PT-49316,71,Female,2024-07-19,2024-07-19,2024-07-21,Type 2 Diabetes,General Medicine,Outpatient
+PT-96643,70,Female,2025-07-06,2025-07-06,2025-07-06,Asthma,Cardiology,Inpatient
+PT-41572,80,Male,2025-09-25,2025-09-25,2025-09-26,Chest Pain,Cardiology,Emergency
+PT-84513,15,Male,2024-07-12,2024-07-12,2024-07-12,Acute Bronchitis,Orthopedics,Outpatient
+PT-86408,76,Male,2025-07-06,2025-07-06,2025-07-06,Chest Pain,Cardiology,Outpatient
+PT-49104,32,Male,2024-10-25,2024-10-25,2024-10-25,Type 2 Diabetes,Pulmonology,Emergency
+PT-90249,61,Male,2025-10-15,2025-10-15,2025-10-18,Type 2 Diabetes,Pulmonology,Outpatient
+PT-39740,85,Female,2025-02-01,2025-02-01,2025-02-02,Gastroenteritis,Orthopedics,Inpatient
+PT-43412,75,Female,2025-06-05,2025-06-05,2025-06-05,Acute Bronchitis,Cardiology,Inpatient
+PT-61251,82,Other,2025-05-20,2025-05-20,2025-05-22,Hypertension,Cardiology,Outpatient
+PT-38977,75,Female,2025-09-16,2025-09-16,2025-09-20,Type 2 Diabetes,Cardiology,Inpatient
+PT-19034,16,Male,2024-08-26,2024-08-26,2024-08-27,Type 2 Diabetes,Orthopedics,Outpatient
+PT-20194,18,Male,2024-09-08,2024-09-08,2024-09-10,Chest Pain,General Medicine,Outpatient
+PT-50869,41,Female,2025-11-25,2025-11-25,2025-11-29,Asthma,Pulmonology,Outpatient
+PT-25069,17,Female,2024-02-17,2024-02-17,2024-02-18,Chest Pain,General Medicine,Outpatient
+PT-33685,52,Male,2024-04-12,2024-04-12,2024-04-12,Chest Pain,Orthopedics,Emergency
+PT-25087,65,Female,2025-04-15,2025-04-15,2025-04-18,Fracture,General Medicine,Outpatient
+PT-33992,42,Male,2025-04-14,2025-04-14,2025-04-14,Type 2 Diabetes,General Medicine,Outpatient
+PT-14771,11,Other,2025-08-21,2025-08-21,2025-08-22,Acute Bronchitis,Orthopedics,Outpatient
+PT-47290,8,Male,2025-11-27,2025-11-27,2025-11-28,Asthma,General Medicine,Outpatient
+PT-42583,87,Female,2024-09-11,2024-09-11,2024-09-11,Asthma,General Medicine,Outpatient
+PT-63797,44,Female,2025-12-29,2025-12-29,2025-12-29,Asthma,General Medicine,Inpatient
+PT-67051,57,Female,2024-12-29,2024-12-29,2024-12-30,Gastroenteritis,Emergency,Outpatient
+PT-25329,14,Male,2025-09-19,2025-09-19,2025-09-19,Chest Pain,General Medicine,Outpatient
+PT-90761,68,Female,2025-09-19,2025-09-19,2025-09-20,Acute Bronchitis,Cardiology,Emergency
+PT-42036,81,Male,2024-06-04,2024-06-04,2024-06-04,Type 2 Diabetes,Emergency,Inpatient
+PT-62267,53,Male,2025-07-03,2025-07-03,2025-07-05,Chest Pain,Orthopedics,Inpatient
+PT-10953,63,Male,2024-04-04,2024-04-04,2024-04-04,Acute Bronchitis,Orthopedics,Outpatient
+PT-99859,80,Male,2024-08-07,2024-08-07,2024-08-09,Acute Bronchitis,Cardiology,Outpatient
+PT-92473,29,Male,2025-02-28,2025-02-28,2025-03-01,Asthma,Orthopedics,Outpatient
+PT-99795,15,Male,2025-09-12,2025-09-12,2025-09-14,Gastroenteritis,General Medicine,Outpatient
+PT-11099,5,Female,2025-12-30,2025-12-30,2025-12-30,Type 2 Diabetes,Cardiology,Outpatient
+PT-41733,16,Female,2025-08-16,2025-08-16,2025-08-19,Acute Bronchitis,Orthopedics,Outpatient
+PT-76140,41,Female,2024-07-26,2024-07-26,2024-07-30,Chest Pain,Cardiology,Outpatient
+PT-90148,51,Male,2024-06-23,2024-06-23,2024-06-23,Gastroenteritis,Orthopedics,Outpatient
+PT-61049,81,Female,2024-10-02,2024-10-02,2024-10-04,Type 2 Diabetes,Cardiology,Inpatient
+PT-86687,5,Male,2025-02-14,2025-02-14,2025-02-14,Chest Pain,Cardiology,Emergency
+PT-27289,59,Female,2025-01-24,2025-01-24,2025-01-24,Type 2 Diabetes,General Medicine,Outpatient
+PT-35157,66,Male,2024-10-09,2024-10-09,2024-10-11,Hypertension,Pulmonology,Outpatient
+PT-37745,5,Female,2024-07-18,2024-07-18,2024-07-18,Acute Bronchitis,Cardiology,Outpatient
+PT-73155,20,Male,2024-10-17,2024-10-17,2024-10-19,Type 2 Diabetes,Cardiology,Outpatient
+PT-54845,85,Female,2025-11-17,2025-11-17,2025-11-17,Acute Bronchitis,General Medicine,Outpatient
+PT-11830,51,Female,2025-12-05,2025-12-05,2025-12-05,Gastroenteritis,General Medicine,Inpatient
+PT-81039,43,Female,2024-11-01,2024-11-01,2024-11-04,Chest Pain,General Medicine,Outpatient
+PT-63775,20,Female,2025-05-14,2025-05-14,2025-05-24,Gastroenteritis,Cardiology,Inpatient
+PT-47565,26,Female,2024-05-13,2024-05-13,2024-05-14,Type 2 Diabetes,Cardiology,Inpatient
+PT-75416,55,Female,2024-01-20,2024-01-20,2024-01-20,Asthma,General Medicine,Outpatient
+PT-61587,51,Female,2025-09-07,2025-09-07,2025-09-07,Type 2 Diabetes,Pulmonology,Inpatient
+PT-31080,35,Female,2024-02-28,2024-02-28,2024-03-01,Asthma,General Medicine,Inpatient
+PT-53887,74,Female,2025-06-09,2025-06-09,2025-06-09,Gastroenteritis,General Medicine,Inpatient
+PT-26924,70,Female,2024-09-27,2024-09-27,2024-10-07,Acute Bronchitis,General Medicine,Emergency
+PT-88943,52,Female,2025-11-26,2025-11-26,2025-11-27,Acute Bronchitis,Cardiology,Outpatient
+PT-14523,13,Male,2024-02-28,2024-02-28,2024-03-02,Hypertension,General Medicine,Outpatient
+PT-27221,70,Male,2024-12-06,2024-12-06,2024-12-07,Asthma,Pulmonology,Outpatient
+PT-80210,68,Female,2025-06-13,2025-06-13,2025-06-15,Gastroenteritis,Cardiology,Outpatient
+PT-64909,47,Female,2025-04-24,2025-04-24,2025-05-04,Fracture,Cardiology,Emergency
+PT-59534,36,Male,2024-02-13,2024-02-13,2024-02-15,Gastroenteritis,General Medicine,Outpatient
+PT-30418,46,Female,2024-04-08,2024-04-08,2024-04-09,Hypertension,Cardiology,Outpatient
+PT-20318,65,Male,2025-09-23,2025-09-23,2025-10-03,Type 2 Diabetes,Pulmonology,Inpatient
+PT-86430,19,Male,2024-08-15,2024-08-15,2024-08-17,Hypertension,General Medicine,Inpatient
+PT-96197,52,Female,2025-08-06,2025-08-06,2025-08-06,Asthma,Cardiology,Outpatient
+PT-31006,29,Female,2025-11-17,2025-11-17,2025-11-17,Fracture,General Medicine,Outpatient
+PT-92203,66,Female,2024-04-30,2024-04-30,2024-05-04,Chest Pain,Cardiology,Inpatient
+PT-59476,38,Female,2025-02-21,2025-02-21,2025-03-03,Type 2 Diabetes,Pulmonology,Emergency
+PT-30646,30,Male,2024-06-23,2024-06-23,2024-06-24,Chest Pain,Cardiology,Emergency
+PT-28858,28,Male,2025-08-04,2025-08-04,2025-08-07,Chest Pain,Cardiology,Outpatient
+PT-59624,78,Female,2025-06-21,2025-06-21,2025-06-23,Type 2 Diabetes,Orthopedics,Outpatient
+PT-70623,53,Male,2024-12-15,2024-12-15,2024-12-15,Asthma,General Medicine,Emergency
+PT-57416,83,Male,2025-11-10,2025-11-10,2025-11-14,Chest Pain,Cardiology,Emergency
+PT-23121,29,Female,2025-07-06,2025-07-06,2025-07-16,Chest Pain,Pulmonology,Outpatient
+PT-95725,70,Female,2024-12-17,2024-12-17,2024-12-19,Asthma,Emergency,Outpatient
+PT-71294,40,Female,2024-01-16,2024-01-16,2024-01-17,Gastroenteritis,Pulmonology,Outpatient
+PT-94567,62,Female,2024-09-11,2024-09-11,2024-09-15,Chest Pain,Cardiology,Inpatient
+PT-37074,21,Male,2025-04-26,2025-04-26,2025-04-26,Type 2 Diabetes,General Medicine,Outpatient
+PT-91852,8,Male,2025-05-10,2025-05-10,2025-05-12,Chest Pain,General Medicine,Outpatient
+PT-39849,62,Male,2025-04-02,2025-04-02,2025-04-03,Acute Bronchitis,Cardiology,Outpatient
+PT-22153,26,Male,2024-05-12,2024-05-12,2024-05-12,Asthma,Cardiology,Emergency
+PT-35288,66,Other,2024-11-01,2024-11-01,2024-11-01,Gastroenteritis,General Medicine,Inpatient
+PT-71741,66,Female,2024-05-10,2024-05-10,2024-05-10,Hypertension,General Medicine,Outpatient
+PT-57386,45,Female,2024-11-25,2024-11-25,2024-12-02,Hypertension,General Medicine,Inpatient
+PT-90087,79,Male,2025-03-16,2025-03-16,2025-03-21,Chest Pain,Cardiology,Outpatient
+PT-11852,59,Male,2025-01-17,2025-01-17,2025-01-17,Acute Bronchitis,Pulmonology,Outpatient
+PT-45161,23,Female,2025-08-25,2025-08-25,2025-08-25,Acute Bronchitis,Cardiology,Emergency
+PT-13745,53,Female,2025-03-08,2025-03-08,2025-03-12,Asthma,General Medicine,Inpatient
+PT-86603,68,Male,2025-11-07,2025-11-07,2025-11-08,Acute Bronchitis,General Medicine,Outpatient
+PT-94624,43,Female,2024-06-14,2024-06-14,2024-06-14,Type 2 Diabetes,Orthopedics,Outpatient
+PT-72001,72,Female,2024-04-03,2024-04-03,2024-04-04,Type 2 Diabetes,General Medicine,Outpatient
+PT-41583,21,Male,2024-05-16,2024-05-16,2024-05-16,Acute Bronchitis,Pulmonology,Outpatient
+PT-47033,22,Female,2025-07-12,2025-07-12,2025-07-13,Acute Bronchitis,General Medicine,Inpatient
+PT-66186,43,Female,2024-12-20,2024-12-20,2024-12-20,Asthma,Cardiology,Outpatient
+PT-76911,54,Male,2024-12-12,2024-12-12,2024-12-12,Fracture,Orthopedics,Outpatient
+PT-62827,85,Female,2025-08-16,2025-08-16,2025-08-18,Chest Pain,Cardiology,Outpatient
+PT-82723,65,Male,2024-11-30,2024-11-30,2024-12-01,Chest Pain,Cardiology,Outpatient
+PT-10717,76,Male,2024-05-05,2024-05-05,2024-05-05,Chest Pain,Cardiology,Inpatient
+PT-99535,26,Female,2025-09-19,2025-09-19,2025-09-19,Chest Pain,Orthopedics,Emergency
+PT-71040,20,Other,2025-12-11,2025-12-11,2025-12-11,Fracture,Emergency,Outpatient
+PT-44007,13,Male,2025-12-04,2025-12-04,2025-12-06,Asthma,Orthopedics,Outpatient
+PT-12844,61,Male,2025-11-04,2025-11-04,2025-11-07,Type 2 Diabetes,Orthopedics,Inpatient
+PT-27478,74,Female,2025-03-01,2025-03-01,2025-03-02,Fracture,Cardiology,Inpatient
+PT-78355,31,Female,2024-06-27,2024-06-27,2024-07-04,Chest Pain,Cardiology,Emergency
+PT-71033,68,Male,2024-12-16,2024-12-16,2024-12-26,Acute Bronchitis,Orthopedics,Outpatient
+PT-65834,16,Female,2025-02-17,2025-02-17,2025-02-18,Acute Bronchitis,Orthopedics,Outpatient
+PT-68080,23,Male,2024-09-24,2024-09-24,2024-09-26,Fracture,General Medicine,Outpatient
+PT-37863,6,Male,2025-09-10,2025-09-10,2025-09-10,Acute Bronchitis,Cardiology,Inpatient
+PT-89352,28,Male,2024-07-09,2024-07-09,2024-07-09,Chest Pain,Cardiology,Outpatient
+PT-41592,57,Male,2024-06-23,2024-06-23,2024-06-27,Fracture,Cardiology,Emergency
+PT-30463,21,Female,2025-01-18,2025-01-18,2025-01-18,Chest Pain,Emergency,Inpatient
+PT-35569,36,Male,2024-01-17,2024-01-17,2024-01-19,Chest Pain,Emergency,Outpatient
+PT-37584,12,Female,2024-04-20,2024-04-20,2024-04-21,Fracture,Orthopedics,Outpatient
+PT-32396,69,Female,2025-04-27,2025-04-27,2025-05-01,Chest Pain,Cardiology,Emergency
+PT-14191,46,Other,2025-11-04,2025-11-04,2025-11-04,Type 2 Diabetes,Orthopedics,Outpatient
+PT-83091,28,Male,2024-08-18,2024-08-18,2024-08-18,Chest Pain,General Medicine,Outpatient
+PT-34920,69,Female,2024-09-29,2024-09-29,2024-10-01,Type 2 Diabetes,General Medicine,Outpatient
+PT-28747,38,Male,2025-07-18,2025-07-18,2025-07-18,Gastroenteritis,Orthopedics,Inpatient
+PT-92806,42,Male,2024-06-18,2024-06-18,2024-06-20,Hypertension,Orthopedics,Outpatient
+PT-29878,20,Male,2024-12-19,2024-12-19,2024-12-19,Type 2 Diabetes,Pulmonology,Outpatient
+PT-45613,46,Male,2024-03-13,2024-03-13,2024-03-13,Acute Bronchitis,Cardiology,Outpatient
+PT-51119,58,Female,2025-01-24,2025-01-24,2025-01-25,Fracture,Emergency,Inpatient
+PT-51017,8,Male,2024-04-30,2024-04-30,2024-05-02,Chest Pain,Cardiology,Inpatient
+PT-56985,84,Male,2025-05-27,2025-05-27,2025-05-29,Fracture,Orthopedics,Emergency
+PT-75183,28,Female,2025-03-13,2025-03-13,2025-03-18,Asthma,Orthopedics,Inpatient
+PT-37021,40,Male,2025-10-13,2025-10-13,2025-10-14,Asthma,Pulmonology,Outpatient
+PT-86323,58,Male,2024-07-05,2024-07-05,2024-07-05,Gastroenteritis,Orthopedics,Inpatient
+PT-75260,36,Male,2025-08-02,2025-08-02,2025-08-03,Gastroenteritis,Orthopedics,Outpatient
+PT-47807,13,Female,2024-07-09,2024-07-09,2024-07-11,Acute Bronchitis,General Medicine,Inpatient
+PT-73991,54,Male,2025-12-15,2025-12-15,2025-12-16,Gastroenteritis,General Medicine,Outpatient
+PT-54930,86,Female,2024-01-16,2024-01-16,2024-01-16,Hypertension,General Medicine,Outpatient
+PT-26785,67,Male,2025-01-05,2025-01-05,2025-01-08,Type 2 Diabetes,Emergency,Outpatient
+PT-76738,9,Male,2024-08-28,2024-08-28,2024-08-29,Type 2 Diabetes,Pulmonology,Outpatient
+PT-65838,40,Female,2025-12-25,2025-12-25,2025-12-25,Hypertension,Pulmonology,Outpatient
+PT-67252,17,Female,2025-02-18,2025-02-18,2025-02-18,Chest Pain,Pulmonology,Outpatient
+PT-30374,52,Male,2024-01-04,2024-01-04,2024-01-04,Asthma,Orthopedics,Inpatient
+PT-42865,15,Female,2025-11-16,2025-11-16,2025-11-18,Type 2 Diabetes,Cardiology,Inpatient
+PT-61816,41,Female,2024-04-20,2024-04-20,2024-04-22,Chest Pain,General Medicine,Emergency
+PT-22838,67,Female,2024-02-10,2024-02-10,2024-02-10,Acute Bronchitis,Orthopedics,Outpatient
+PT-96380,38,Female,2024-02-23,2024-02-23,2024-02-25,Asthma,General Medicine,Outpatient
+PT-27893,59,Other,2025-12-17,2025-12-17,2025-12-17,Gastroenteritis,Cardiology,Inpatient
+PT-67228,76,Male,2025-09-28,2025-09-28,2025-09-28,Fracture,Cardiology,Outpatient
+PT-78348,29,Female,2024-10-26,2024-10-26,2024-10-26,Type 2 Diabetes,Cardiology,Outpatient
+PT-79082,73,Other,2024-11-17,2024-11-17,2024-11-18,Type 2 Diabetes,Orthopedics,Inpatient
+PT-37010,81,Male,2024-02-21,2024-02-21,2024-02-25,Chest Pain,General Medicine,Outpatient
+PT-73239,20,Male,2024-07-27,2024-07-27,2024-07-28,Gastroenteritis,General Medicine,Emergency
+PT-42869,29,Female,2025-03-22,2025-03-22,2025-04-01,Hypertension,Orthopedics,Outpatient
+PT-96454,30,Female,2025-02-03,2025-02-03,2025-02-10,Type 2 Diabetes,Cardiology,Inpatient
+PT-61532,15,Male,2025-10-16,2025-10-16,2025-10-17,Fracture,Cardiology,Outpatient
+PT-23026,79,Male,2024-02-14,2024-02-14,2024-02-14,Fracture,Cardiology,Inpatient
+PT-90131,79,Female,2025-01-24,2025-01-24,2025-01-25,Asthma,Cardiology,Inpatient
+PT-71600,19,Male,2024-01-21,2024-01-21,2024-01-22,Acute Bronchitis,Cardiology,Inpatient
+PT-45755,35,Female,2024-03-09,2024-03-09,2024-03-09,Type 2 Diabetes,General Medicine,Outpatient
+PT-45242,57,Male,2025-08-14,2025-08-14,2025-08-14,Acute Bronchitis,Orthopedics,Outpatient
+PT-61778,34,Female,2024-01-31,2024-01-31,2024-02-04,Acute Bronchitis,Cardiology,Outpatient
+PT-30233,7,Male,2024-04-02,2024-04-02,2024-04-07,Acute Bronchitis,Cardiology,Emergency
+PT-10261,76,Male,2024-06-11,2024-06-11,2024-06-11,Fracture,Orthopedics,Inpatient
+PT-98346,38,Female,2025-09-18,2025-09-18,2025-09-18,Hypertension,Orthopedics,Outpatient
+PT-53158,58,Male,2024-08-13,2024-08-13,2024-08-13,Type 2 Diabetes,Emergency,Inpatient
+PT-50623,66,Other,2024-08-23,2024-08-23,2024-08-24,Type 2 Diabetes,General Medicine,Outpatient
+PT-47531,62,Female,2025-05-08,2025-05-08,2025-05-10,Gastroenteritis,General Medicine,Outpatient
+PT-28702,76,Male,2025-11-30,2025-11-30,2025-12-02,Gastroenteritis,Orthopedics,Inpatient
+PT-14916,8,Female,2025-01-28,2025-01-28,2025-01-28,Acute Bronchitis,General Medicine,Emergency
+PT-87258,24,Female,2024-03-06,2024-03-06,2024-03-08,Type 2 Diabetes,Orthopedics,Outpatient
+PT-13126,66,Female,2024-09-05,2024-09-05,2024-09-05,Hypertension,Orthopedics,Outpatient
+PT-51091,6,Female,2025-12-11,2025-12-11,2025-12-16,Chest Pain,Cardiology,Inpatient
+PT-45318,62,Female,2025-02-20,2025-02-20,2025-02-20,Chest Pain,General Medicine,Outpatient
+PT-36788,74,Male,2025-02-22,2025-02-22,2025-02-22,Acute Bronchitis,General Medicine,Outpatient
+PT-24911,56,Male,2024-12-17,2024-12-17,2024-12-19,Gastroenteritis,Emergency,Outpatient
+PT-92985,74,Male,2025-07-16,2025-07-16,2025-07-19,Chest Pain,Pulmonology,Inpatient
+PT-16829,20,Female,2024-05-24,2024-05-24,2024-06-03,Asthma,Cardiology,Outpatient
+PT-67391,42,Male,2024-09-02,2024-09-02,2024-09-03,Chest Pain,Cardiology,Inpatient
+PT-65416,58,Female,2024-12-26,2024-12-26,2024-12-26,Type 2 Diabetes,Cardiology,Outpatient
+PT-90322,42,Male,2025-05-04,2025-05-04,2025-05-05,Acute Bronchitis,Pulmonology,Outpatient
+PT-64113,73,Female,2025-09-17,2025-09-17,2025-09-22,Fracture,Orthopedics,Inpatient
+PT-23076,18,Female,2025-11-11,2025-11-11,2025-11-11,Asthma,Cardiology,Outpatient
+PT-84455,77,Male,2025-04-15,2025-04-15,2025-04-17,Acute Bronchitis,General Medicine,Outpatient
+PT-89373,67,Male,2025-08-27,2025-08-27,2025-08-27,Fracture,Orthopedics,Emergency
+PT-24096,77,Male,2025-07-07,2025-07-07,2025-07-09,Asthma,Cardiology,Inpatient
+PT-95030,22,Female,2025-06-01,2025-06-01,2025-06-02,Asthma,General Medicine,Outpatient
+PT-92263,48,Male,2024-02-27,2024-02-27,2024-02-28,Chest Pain,General Medicine,Inpatient
+PT-37772,69,Male,2024-11-07,2024-11-07,2024-11-07,Type 2 Diabetes,Emergency,Outpatient
+PT-40024,52,Male,2025-05-07,2025-05-07,2025-05-08,Fracture,Pulmonology,Emergency
+PT-98380,31,Female,2025-07-27,2025-07-27,2025-07-28,Chest Pain,General Medicine,Inpatient
+PT-82398,34,Female,2024-10-27,2024-10-27,2024-10-29,Chest Pain,General Medicine,Outpatient
+PT-49088,55,Female,2024-07-04,2024-07-04,2024-07-04,Chest Pain,Pulmonology,Inpatient
+PT-91747,28,Male,2024-09-24,2024-09-24,2024-09-24,Chest Pain,General Medicine,Outpatient
+PT-61674,36,Male,2025-06-28,2025-06-28,2025-07-01,Type 2 Diabetes,Cardiology,Outpatient
+PT-86585,35,Male,2025-05-24,2025-05-24,2025-05-27,Type 2 Diabetes,Cardiology,Inpatient
+PT-48350,18,Male,2024-06-06,2024-06-06,2024-06-07,Fracture,General Medicine,Outpatient
+PT-44666,83,Male,2025-10-17,2025-10-17,2025-10-19,Asthma,General Medicine,Outpatient
+PT-19926,85,Female,2025-07-19,2025-07-19,2025-07-24,Fracture,General Medicine,Emergency
+PT-56166,55,Female,2024-03-19,2024-03-19,2024-03-19,Fracture,Orthopedics,Emergency
+PT-46291,20,Female,2024-04-04,2024-04-04,2024-04-07,Asthma,Emergency,Inpatient
+PT-53974,81,Female,2024-03-21,2024-03-21,2024-03-21,Gastroenteritis,Pulmonology,Emergency
+PT-62648,34,Female,2025-09-11,2025-09-11,2025-09-11,Chest Pain,General Medicine,Outpatient
+PT-37352,68,Male,2024-02-16,2024-02-16,2024-02-16,Asthma,Orthopedics,Inpatient
+PT-62026,71,Female,2024-03-23,2024-03-23,2024-03-23,Chest Pain,General Medicine,Outpatient
+PT-39580,66,Female,2025-11-20,2025-11-20,2025-11-20,Gastroenteritis,Orthopedics,Outpatient
+PT-33816,6,Male,2025-02-02,2025-02-02,2025-02-02,Chest Pain,Orthopedics,Emergency
+PT-93179,18,Male,2024-11-16,2024-11-16,2024-11-16,Fracture,Cardiology,Emergency
+PT-70860,15,Female,2025-02-15,2025-02-15,2025-02-18,Gastroenteritis,Cardiology,Inpatient
+PT-16586,83,Male,2024-11-05,2024-11-05,2024-11-05,Gastroenteritis,Emergency,Inpatient
+PT-94653,77,Female,2024-11-17,2024-11-17,2024-11-17,Type 2 Diabetes,Cardiology,Outpatient
+PT-43493,56,Male,2025-03-07,2025-03-07,2025-03-07,Asthma,General Medicine,Outpatient
+PT-58618,22,Male,2025-11-05,2025-11-05,2025-11-07,Asthma,Cardiology,Emergency
+PT-87374,81,Female,2025-11-26,2025-11-26,2025-11-26,Type 2 Diabetes,Cardiology,Outpatient
+PT-68601,16,Male,2025-01-22,2025-01-22,2025-01-22,Chest Pain,Pulmonology,Outpatient
+PT-63118,66,Female,2024-09-16,2024-09-16,2024-09-18,Asthma,Cardiology,Emergency
+PT-95858,40,Male,2025-09-30,2025-09-30,2025-10-01,Fracture,Pulmonology,Emergency
+PT-25608,40,Female,2024-01-11,2024-01-11,2024-01-13,Asthma,Pulmonology,Inpatient
+PT-29455,53,Other,2024-06-28,2024-06-28,2024-06-28,Chest Pain,Cardiology,Inpatient
+PT-41995,63,Female,2024-08-16,2024-08-16,2024-08-18,Acute Bronchitis,Pulmonology,Inpatient
+PT-76640,5,Female,2024-11-27,2024-11-27,2024-11-29,Type 2 Diabetes,General Medicine,Emergency
+PT-30317,63,Female,2024-10-12,2024-10-12,2024-10-12,Chest Pain,Cardiology,Inpatient
+PT-46922,29,Female,2024-10-06,2024-10-06,2024-10-06,Acute Bronchitis,Cardiology,Outpatient
+PT-53495,28,Male,2025-05-30,2025-05-30,2025-06-02,Asthma,General Medicine,Outpatient
+PT-73337,83,Male,2024-07-21,2024-07-21,2024-07-21,Chest Pain,Emergency,Inpatient
+PT-22072,59,Male,2025-10-06,2025-10-06,2025-10-06,Chest Pain,Orthopedics,Outpatient
+PT-48472,32,Female,2025-12-24,2025-12-24,2025-12-25,Gastroenteritis,Cardiology,Emergency
+PT-27046,32,Female,2025-08-02,2025-08-02,2025-08-05,Acute Bronchitis,General Medicine,Outpatient
+PT-93443,26,Female,2025-05-16,2025-05-16,2025-05-16,Type 2 Diabetes,Pulmonology,Outpatient
+PT-38525,67,Female,2025-03-07,2025-03-07,2025-03-08,Hypertension,General Medicine,Outpatient
+PT-82106,47,Male,2024-11-14,2024-11-14,2024-11-15,Type 2 Diabetes,General Medicine,Outpatient
+PT-34678,8,Female,2024-05-14,2024-05-14,2024-05-17,Acute Bronchitis,General Medicine,Outpatient
+PT-83140,15,Male,2025-07-21,2025-07-21,2025-07-22,Asthma,Cardiology,Inpatient
+PT-58274,33,Female,2024-02-02,2024-02-02,2024-02-02,Acute Bronchitis,Orthopedics,Outpatient
+PT-60736,26,Female,2025-09-05,2025-09-05,2025-09-07,Fracture,General Medicine,Inpatient
+PT-14914,81,Male,2025-06-23,2025-06-23,2025-06-23,Chest Pain,Cardiology,Inpatient
+PT-45022,21,Male,2025-01-30,2025-01-30,2025-02-04,Chest Pain,Orthopedics,Outpatient
+PT-24908,81,Female,2025-10-14,2025-10-14,2025-10-14,Fracture,Emergency,Outpatient
+PT-14798,60,Male,2025-11-05,2025-11-05,2025-11-06,Gastroenteritis,General Medicine,Inpatient
+PT-78130,25,Male,2025-01-08,2025-01-08,2025-01-15,Fracture,Cardiology,Outpatient
+PT-95215,49,Male,2025-10-05,2025-10-05,2025-10-05,Asthma,Emergency,Emergency
+PT-12052,35,Male,2025-05-04,2025-05-04,2025-05-05,Asthma,Emergency,Outpatient
+PT-99414,35,Male,2024-10-05,2024-10-05,2024-10-05,Asthma,Pulmonology,Inpatient
+PT-31623,41,Other,2025-04-08,2025-04-08,2025-04-10,Type 2 Diabetes,Cardiology,Inpatient
+PT-17447,22,Female,2024-09-11,2024-09-11,2024-09-13,Asthma,Cardiology,Emergency
+PT-53237,77,Male,2025-10-26,2025-10-26,2025-10-27,Acute Bronchitis,Pulmonology,Emergency
+PT-55300,33,Male,2024-05-04,2024-05-04,2024-05-11,Hypertension,Cardiology,Emergency
+PT-16336,80,Male,2024-10-03,2024-10-03,2024-10-04,Asthma,Cardiology,Outpatient
+PT-96278,63,Male,2024-01-08,2024-01-08,2024-01-11,Gastroenteritis,General Medicine,Outpatient
+PT-87305,39,Female,2025-07-21,2025-07-21,2025-07-21,Hypertension,Pulmonology,Outpatient
+PT-91825,45,Male,2024-08-06,2024-08-06,2024-08-13,Chest Pain,Orthopedics,Outpatient
+PT-23171,67,Male,2025-10-04,2025-10-04,2025-10-05,Acute Bronchitis,Cardiology,Outpatient
+PT-41291,34,Female,2024-12-13,2024-12-13,2024-12-14,Fracture,General Medicine,Outpatient
+PT-86864,16,Female,2024-08-29,2024-08-29,2024-08-31,Acute Bronchitis,General Medicine,Inpatient
+PT-42059,42,Female,2024-09-25,2024-09-25,2024-09-25,Type 2 Diabetes,General Medicine,Outpatient
+PT-99665,69,Female,2025-10-04,2025-10-04,2025-10-04,Hypertension,Cardiology,Inpatient
+PT-58394,17,Male,2024-06-08,2024-06-08,2024-06-12,Type 2 Diabetes,Cardiology,Inpatient
+PT-69714,72,Male,2025-06-06,2025-06-06,2025-06-10,Asthma,General Medicine,Outpatient
+PT-21596,28,Female,2025-10-04,2025-10-04,2025-10-05,Chest Pain,Cardiology,Outpatient
+PT-54513,74,Female,2025-01-10,2025-01-10,2025-01-13,Acute Bronchitis,Orthopedics,Outpatient
+PT-53004,22,Female,2025-09-20,2025-09-20,2025-09-20,Asthma,General Medicine,Outpatient
+PT-79711,45,Female,2024-07-13,2024-07-13,2024-07-14,Type 2 Diabetes,General Medicine,Inpatient
+PT-87162,87,Female,2024-03-25,2024-03-25,2024-03-29,Fracture,Cardiology,Outpatient
+PT-80023,50,Male,2024-09-17,2024-09-17,2024-09-19,Type 2 Diabetes,Orthopedics,Inpatient
+PT-44811,9,Male,2024-03-20,2024-03-20,2024-03-20,Chest Pain,General Medicine,Outpatient
+PT-60610,30,Female,2025-05-04,2025-05-04,2025-05-05,Hypertension,Orthopedics,Outpatient
+PT-40573,21,Female,2024-08-07,2024-08-07,2024-08-07,Acute Bronchitis,General Medicine,Outpatient
+PT-54085,24,Male,2024-01-08,2024-01-08,2024-01-08,Chest Pain,Cardiology,Inpatient
+PT-11540,21,Male,2024-12-02,2024-12-02,2024-12-02,Asthma,General Medicine,Outpatient
+PT-96762,85,Male,2024-05-31,2024-05-31,2024-06-01,Acute Bronchitis,Cardiology,Outpatient
+PT-30519,39,Female,2024-05-30,2024-05-30,2024-06-04,Chest Pain,Orthopedics,Outpatient
+PT-56849,48,Female,2025-11-03,2025-11-03,2025-11-05,Gastroenteritis,Cardiology,Inpatient
+PT-99349,36,Female,2024-09-30,2024-09-30,2024-10-01,Gastroenteritis,Orthopedics,Inpatient
+PT-91603,25,Male,2025-11-18,2025-11-18,2025-11-18,Acute Bronchitis,Pulmonology,Outpatient
+PT-73964,50,Male,2024-03-31,2024-03-31,2024-04-02,Type 2 Diabetes,Cardiology,Emergency
+PT-35915,77,Male,2024-07-15,2024-07-15,2024-07-16,Fracture,Cardiology,Outpatient
+PT-36227,81,Female,2024-07-13,2024-07-13,2024-07-14,Chest Pain,Cardiology,Outpatient
+PT-62238,25,Female,2025-05-21,2025-05-21,2025-05-22,Type 2 Diabetes,Cardiology,Outpatient
+PT-79388,21,Male,2025-11-12,2025-11-12,2025-11-13,Chest Pain,General Medicine,Inpatient
+PT-28296,55,Female,2025-01-15,2025-01-15,2025-01-19,Asthma,Cardiology,Outpatient
+PT-24148,59,Other,2024-07-30,2024-07-30,2024-08-02,Type 2 Diabetes,General Medicine,Outpatient
+PT-20212,82,Female,2024-12-24,2024-12-24,2024-12-24,Chest Pain,General Medicine,Emergency
+PT-17172,63,Male,2025-11-12,2025-11-12,2025-11-14,Fracture,Cardiology,Inpatient
+PT-78758,28,Male,2024-06-10,2024-06-10,2024-06-10,Type 2 Diabetes,Cardiology,Emergency
+PT-38072,51,Other,2024-12-18,2024-12-18,2024-12-20,Fracture,General Medicine,Outpatient
+PT-17943,61,Female,2024-04-27,2024-04-27,2024-04-28,Fracture,General Medicine,Emergency
+PT-36858,82,Male,2024-07-01,2024-07-01,2024-07-03,Asthma,Orthopedics,Outpatient
+PT-91154,58,Male,2024-01-28,2024-01-28,2024-01-28,Chest Pain,Cardiology,Inpatient
+PT-32803,32,Female,2025-11-20,2025-11-20,2025-11-23,Acute Bronchitis,Cardiology,Inpatient
+PT-82900,55,Male,2025-02-01,2025-02-01,2025-02-04,Gastroenteritis,Pulmonology,Outpatient
+PT-73851,61,Female,2024-02-09,2024-02-09,2024-02-11,Chest Pain,Cardiology,Emergency
+PT-89612,24,Male,2025-05-23,2025-05-23,2025-05-23,Chest Pain,Orthopedics,Inpatient
+PT-14976,51,Male,2024-11-03,2024-11-03,2024-11-05,Acute Bronchitis,Pulmonology,Outpatient
+PT-17257,60,Female,2024-12-07,2024-12-07,2024-12-12,Hypertension,General Medicine,Inpatient
+PT-32160,37,Female,2025-07-04,2025-07-04,2025-07-08,Acute Bronchitis,Cardiology,Inpatient
+PT-13201,29,Male,2024-11-16,2024-11-16,2024-11-16,Gastroenteritis,Cardiology,Emergency
+PT-94723,6,Male,2025-07-14,2025-07-14,2025-07-17,Type 2 Diabetes,General Medicine,Inpatient
+PT-79705,40,Male,2025-03-25,2025-03-25,2025-04-01,Hypertension,General Medicine,Inpatient
+PT-13685,10,Male,2024-03-16,2024-03-16,2024-03-18,Asthma,Cardiology,Inpatient
+PT-36561,79,Female,2024-11-24,2024-11-24,2024-11-24,Chest Pain,Cardiology,Inpatient
+PT-32040,31,Female,2025-01-24,2025-01-24,2025-01-26,Acute Bronchitis,General Medicine,Outpatient
+PT-76644,47,Female,2025-10-07,2025-10-07,2025-10-07,Fracture,Orthopedics,Emergency
+PT-12416,64,Male,2025-05-31,2025-05-31,2025-06-01,Fracture,Pulmonology,Inpatient
+PT-40485,47,Male,2024-12-16,2024-12-16,2024-12-19,Asthma,Emergency,Outpatient
+PT-35569,17,Female,2024-05-25,2024-05-25,2024-05-30,Gastroenteritis,Cardiology,Outpatient
+PT-64505,25,Female,2024-04-20,2024-04-20,2024-04-20,Chest Pain,Cardiology,Inpatient
+PT-97596,12,Male,2025-04-28,2025-04-28,2025-04-28,Gastroenteritis,General Medicine,Outpatient
+PT-11312,73,Male,2025-03-24,2025-03-24,2025-03-24,Acute Bronchitis,Cardiology,Inpatient
+PT-55701,64,Female,2025-06-19,2025-06-19,2025-06-20,Type 2 Diabetes,Pulmonology,Outpatient
+PT-40668,73,Male,2024-05-16,2024-05-16,2024-05-18,Fracture,Pulmonology,Outpatient
+PT-89180,21,Female,2024-08-20,2024-08-20,2024-08-20,Chest Pain,Emergency,Outpatient
+PT-16128,80,Male,2024-05-22,2024-05-22,2024-05-22,Chest Pain,Orthopedics,Inpatient
+PT-21285,82,Female,2025-08-06,2025-08-06,2025-08-06,Hypertension,Orthopedics,Inpatient
+PT-20900,70,Female,2025-06-28,2025-06-28,2025-06-28,Acute Bronchitis,Cardiology,Outpatient
+PT-65606,71,Male,2024-08-27,2024-08-27,2024-09-06,Type 2 Diabetes,General Medicine,Outpatient
+PT-47325,68,Male,2024-10-21,2024-10-21,2024-10-31,Chest Pain,Pulmonology,Inpatient
+PT-86734,74,Female,2025-06-12,2025-06-12,2025-06-19,Asthma,General Medicine,Outpatient
+PT-83955,60,Female,2025-10-08,2025-10-08,2025-10-08,Gastroenteritis,General Medicine,Inpatient
+PT-55444,62,Male,2024-07-29,2024-07-29,2024-07-29,Acute Bronchitis,Cardiology,Outpatient
+PT-40334,49,Male,2025-03-27,2025-03-27,2025-03-27,Hypertension,General Medicine,Inpatient
+PT-60100,18,Male,2024-06-19,2024-06-19,2024-06-22,Acute Bronchitis,Cardiology,Inpatient
+PT-70087,52,Female,2025-08-29,2025-08-29,2025-09-02,Gastroenteritis,General Medicine,Inpatient
+PT-82295,36,Female,2025-02-15,2025-02-15,2025-02-15,Chest Pain,Cardiology,Outpatient
+PT-60478,82,Male,2025-03-09,2025-03-09,2025-03-09,Chest Pain,Orthopedics,Emergency
+PT-18540,63,Female,2025-04-11,2025-04-11,2025-04-12,Fracture,General Medicine,Emergency
+PT-36166,42,Male,2025-01-02,2025-01-02,2025-01-04,Gastroenteritis,Cardiology,Outpatient
+PT-80245,27,Female,2024-11-01,2024-11-01,2024-11-03,Chest Pain,Cardiology,Outpatient
+PT-78978,27,Male,2024-02-07,2024-02-07,2024-02-07,Fracture,General Medicine,Inpatient
+PT-68379,37,Female,2024-07-08,2024-07-08,2024-07-08,Asthma,Pulmonology,Outpatient
+PT-47566,53,Male,2024-04-15,2024-04-15,2024-04-16,Acute Bronchitis,Orthopedics,Inpatient
+PT-10523,74,Male,2024-01-21,2024-01-21,2024-01-23,Type 2 Diabetes,General Medicine,Inpatient
+PT-61155,29,Male,2025-02-03,2025-02-03,2025-02-05,Hypertension,General Medicine,Outpatient
+PT-28841,8,Male,2024-03-04,2024-03-04,2024-03-06,Gastroenteritis,Cardiology,Inpatient
+PT-94128,63,Male,2024-04-06,2024-04-06,2024-04-10,Chest Pain,Emergency,Outpatient
+PT-15160,78,Female,2024-10-17,2024-10-17,2024-10-24,Type 2 Diabetes,Cardiology,Outpatient
+PT-27914,73,Male,2024-10-02,2024-10-02,2024-10-02,Chest Pain,General Medicine,Outpatient
+PT-21621,53,Female,2025-08-21,2025-08-21,2025-08-22,Hypertension,Cardiology,Inpatient
+PT-83755,78,Male,2025-12-02,2025-12-02,2025-12-04,Type 2 Diabetes,Cardiology,Outpatient
+PT-55276,80,Male,2024-06-17,2024-06-17,2024-06-27,Acute Bronchitis,General Medicine,Outpatient
+PT-55142,52,Male,2025-02-17,2025-02-17,2025-02-17,Chest Pain,Cardiology,Inpatient
+PT-71642,26,Male,2025-11-07,2025-11-07,2025-11-08,Gastroenteritis,General Medicine,Emergency
+PT-72677,35,Female,2025-12-30,2025-12-30,2025-12-31,Type 2 Diabetes,Cardiology,Outpatient
+PT-59924,10,Male,2024-05-08,2024-05-08,2024-05-08,Chest Pain,General Medicine,Outpatient
+PT-74133,69,Male,2025-07-01,2025-07-01,2025-07-01,Type 2 Diabetes,Orthopedics,Outpatient
+PT-18881,86,Male,2025-04-17,2025-04-17,2025-04-17,Fracture,General Medicine,Outpatient
+PT-74681,75,Female,2024-06-18,2024-06-18,2024-06-18,Asthma,Pulmonology,Outpatient
+PT-90244,33,Female,2024-08-10,2024-08-10,2024-08-12,Gastroenteritis,General Medicine,Outpatient
+PT-89398,74,Male,2025-03-04,2025-03-04,2025-03-05,Acute Bronchitis,General Medicine,Inpatient
+PT-16038,36,Female,2024-12-28,2024-12-28,2025-01-04,Fracture,Orthopedics,Outpatient
+PT-83901,69,Male,2024-07-13,2024-07-13,2024-07-18,Hypertension,Cardiology,Emergency
+PT-38526,45,Female,2024-11-14,2024-11-14,2024-11-19,Acute Bronchitis,Cardiology,Outpatient
+PT-24858,38,Male,2025-02-11,2025-02-11,2025-02-11,Acute Bronchitis,Cardiology,Outpatient
+PT-54506,22,Male,2025-12-18,2025-12-18,2025-12-19,Fracture,Orthopedics,Inpatient
+PT-26080,84,Male,2024-01-27,2024-01-27,2024-01-28,Type 2 Diabetes,General Medicine,Inpatient
+PT-79056,60,Male,2025-12-15,2025-12-15,2025-12-15,Type 2 Diabetes,Cardiology,Inpatient

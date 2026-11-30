@@ -1,0 +1,516 @@
+patient_key,age_group,gender_category,visit_date,department,visit_type,diagnosis_category,admission_date,discharge_date,readmission_flag,bill_amount,outcome_category
+P-00264,36-50,Female,2025-04-25,Cardiology,Inpatient,Fracture,2025-04-25,2025-04-28,No,50592.81,Discharged to Home
+P-00163,0-17,Female,17/08/2025,Orthopaedics,Inpatient,Type 2 Diabetes,2025-08-17,2025-08-20,No,56078.86,Discharged to Home
+P-00274,36-50,Male,31/03/2025,Pediatrics,Inpatient,Gastroenteritis,2025-03-31,2025-04-03,No,43778.94,Discharged to Home
+P-00109,36-50,Male,2025-01-31,Cardiology,Inpatient,Acute Bronchitis,2025-01-31,2025-02-02,Yes,47482.9,Referred Out
+P-00160,51-65,Male,2026-06-02,Pediatrics,Outpatient,Hypertension,2026-06-02,2026-06-02,,1139.4,Discharged to Home
+P-00244,18-35,Female,23/07/2025,Oncology,Outpatient,Gastroenteritis,2025-07-23,2025-07-23,No,1998.3,Discharged to Home
+P-00157,65+,male,2026-04-05,Pediatrics,Inpatient,Fracture,2026-04-05,2026-04-11,Yes,66639.79,Admitted
+P-00308,0-17,Male,2025-01-07,Neurology,Outpatient,Asthma,2025-01-07,2025-01-07,No,1658.62,Discharged to Home
+P-00279,18-35,Male,2026-03-09,General Medicine,Outpatient,Fracture,2026-03-09,2026-03-09,No,1188.78,Discharged to Home
+P-00140,18-35,Female,2025-08-09,Neurology,Outpatient,Chest Pain,2025-08-09,2025-08-09,No,1719.99,Discharged to Home
+P-00127,51-65,Male,2025-04-05,Emergency,Emergency,Type 2 Diabetes,2025-04-05,2025-04-06,No,26108.5,Discharged to Home
+P-00192,0-17,Male,2025-12-19,Pediatrics,Outpatient,Fracture,2025-12-19,2025-12-19,No,1675.95,Discharged to Home
+P-00307,65+,Female,2025-02-14,Oncology,Outpatient,Routine Checkup,2025-02-14,2025-02-14,No,1287.79,Discharged to Home
+P-00238,18-35,Female,2025-05-08,Emergency,Inpatient,Type 2 Diabetes,2025-05-08,2025-05-15,No,67422.13,Discharged to Home
+P-00242,36-50,Male,2025-10-28,Neurology,Outpatient,,2025-10-28,2025-10-28,No,1380.47,Discharged to Home
+P-00248,18-35,Female,2025-07-16,Oncology,Emergency,Type 2 Diabetes,2025-07-16,2025-07-16,No,17453.47,Discharged to Home
+P-00112,18-35,Male,2025-08-22,Neurology,Outpatient,Fracture,2025-08-22,2025-08-22,No,1525.51,Discharged to Home
+P-00121,65+,Female,2025-08-27,Neurology,Outpatient,Type 2 Diabetes,2025-08-27,2025-08-27,No,1755.37,Discharged to Home
+P-00198,65+,Female,2025-10-12,Emergency,Inpatient,Chest Pain,2025-10-12,2025-10-16,No,56220.9,Discharged to Home
+P-00142,36-50,Male,2026-01-15,General Medicine,Outpatient,Acute Bronchitis,2026-01-15,2026-01-15,No,1441.37,Discharged to Home
+P-00272,0-17,Male,2025-10-01,Oncology,Emergency,Type 2 Diabetes,2025-10-01,2025-10-01,No,15199.3,Referred Out
+P-00256,65+,Male,2025-06-25,Pediatrics,Outpatient,Acute Bronchitis,2025-06-25,2025-06-25,No,1841.39,Discharged to Home
+P-00142,18-35,Male,2026-04-19,Emergency,Outpatient,Fracture,2026-04-19,2026-04-19,No,1371.08,Discharged to Home
+P-00337,0-17,Male,2025-08-13,Oncology,Emergency,Chest Pain,2025-08-13,2025-08-13,No,27121.35,Discharged to Home
+P-00316,65+,Male,2025-02-27,Orthopaedics,Inpatient,Hypertension,2025-02-27,2025-03-06,No,66799.26,Discharged to Home
+P-00307,0-17,Female,2025-11-20,Emergency,Inpatient,Fracture,2025-11-20,2025-11-22,No,49923.72,Discharged to Home
+P-00117,18-35,Female,2025-08-05,Pediatrics,Outpatient,Chest Pain,2025-08-05,2025-08-05,No,1075.86,Discharged to Home
+P-00155,65+,Female,2026-05-27,Emergency,Outpatient,Routine Checkup,2026-05-27,2026-05-27,No,1237.28,Discharged to Home
+P-00137,51-65,FEMALE,2025-09-29,Orthopaedics,Inpatient,Acute Bronchitis,2025-09-29,2025-10-02,Yes,50449.12,Discharged to Home
+P-00291,18-35,Female,2025-09-27,Oncology,Emergency,Gastroenteritis,2025-09-27,2025-09-29,No,29236.38,Discharged to Home
+P-00330,0-17,Male,2026-02-13,General Medicine,Emergency,Acute Bronchitis,2026-02-13,2026-02-14,No,23525.75,Discharged to Home
+P-00136,18-35,Female,2026-06-06,Emergency,Inpatient,Type 2 Diabetes,2026-06-06,2026-06-11,No,54142.36,Discharged to Home
+P-00294,65+,Female,2025-02-18,Neurology,Inpatient,Type 2 Diabetes,2025-02-18,2025-02-21,No,47921.74,Admitted
+P-00140,51-65,female,2025-06-13,Neurology,Outpatient,Gastroenteritis,2025-06-13,2025-06-13,No,1469.4,Discharged to Home
+P-00253,36-50,Female,2025-03-07,Emergency,Outpatient,Gastroenteritis,2025-03-07,2025-03-07,No,1012.94,Discharged to Home
+P-00253,0-17,Female,2026-04-25,Pediatrics,Outpatient,Fracture,2026-04-25,2026-04-25,No,1692.01,Discharged to Home
+P-00349,65+,Female,2025-01-12,Oncology,Emergency,Type 2 Diabetes,2025-01-12,2025-01-12,,18065.54,Referred Out
+P-00275,65+,Female,2025-10-01,Neurology,Outpatient,Chest Pain,2025-10-01,2025-10-01,No,1609.12,Discharged to Home
+P-00129,36-50,Female,2025-10-28,Emergency,Outpatient,Asthma,2025-10-28,2025-10-28,,1424.93,Discharged to Home
+P-00217,65+,Female,04/01/2025,Oncology,Inpatient,Fracture,2025-01-04,2025-01-08,No,44656.96,Transferred
+P-00349,51-65,Female,2026-05-28,Neurology,Inpatient,Asthma,2026-05-28,2026-06-05,No,85981.61,Discharged to Home
+P-00230,65+,Male,2025-04-19,Neurology,Outpatient,Fracture,2025-04-19,2025-04-19,No,1695.87,Discharged to Home
+P-00316,0-17,Female,2026-06-04,Pediatrics,Outpatient,Acute Bronchitis,2026-06-04,2026-06-04,No,2160.13,Discharged to Home
+P-00140,18-35,Female,2026-01-18,Neurology,Outpatient,Asthma,2026-01-18,2026-01-18,No,696.46,Discharged to Home
+P-00239,0-17,Female,2026-06-28,Cardiology,Outpatient,Chest Pain,2026-06-28,2026-06-28,No,1372.5,Discharged to Home
+P-00226,51-65,M,2025-01-20,Cardiology,Inpatient,Chest Pain,2025-01-20,2025-01-22,No,34916.91,Discharged to Home
+P-00325,51-65,Female,2025-11-11,Orthopaedics,Emergency,Hypertension,2025-11-11,2025-11-12,No,,Discharged to Home
+P-00162,0-17,Male,22/03/2025,Cardiology,Emergency,Routine Checkup,2025-03-22,2025-03-24,,29483.52,Discharged to Home
+P-00309,18-35,Male,2025-03-12,Neurology,Outpatient,Asthma,2025-03-12,2025-03-12,No,1967.91,Discharged to Home
+P-00133,51-65,Male,2026-05-02,Pediatrics,Emergency,Asthma,2026-05-02,2026-05-03,No,23917.44,Discharged to Home
+P-00168,36-50,Male,2026-06-25,Neurology,Outpatient,Gastroenteritis,2026-06-25,2026-06-25,No,1266.91,Discharged to Home
+P-00347,0-17,Female,2025-08-05,Pediatrics,Outpatient,Acute Bronchitis,2025-08-05,2025-08-05,No,2005.2,Discharged to Home
+P-00283,18-35,Male,2025-11-16,Emergency,Outpatient,Chest Pain,2025-11-16,2025-11-16,No,1890.07,Discharged to Home
+P-00213,0-17,Male,2026-06-14,Emergency,Inpatient,Type 2 Diabetes,2026-06-14,2026-06-19,No,69424.48,Discharged to Home
+P-00164,36-50,Female,19/08/2025,Cardiology,Inpatient,Chest Pain,2025-08-19,2025-08-28,No,83607.44,Discharged to Home
+P-00106,18-35,Female,2025-08-24,Pediatrics,Outpatient,Acute Bronchitis,2025-08-24,2025-08-24,No,1132.06,Discharged to Home
+P-00102,51-65,Male,2025-03-14,Oncology,Outpatient,Hypertension,2025-03-14,2025-03-14,No,1683.2,Discharged to Home
+P-00159,65+,Female,2025-03-11,Cardiology,Inpatient,Chest Pain,2025-03-11,2025-03-17,No,75894.13,Discharged to Home
+P-00119,18-35,Female,11/06/2026,Orthopaedics,Emergency,Fracture,2026-06-11,2026-06-12,No,21072.3,Admitted
+P-00272,36-50,Female,2026-05-13,Orthopaedics,Outpatient,Asthma,2026-05-13,2026-05-13,,1441.57,Discharged to Home
+P-00286,65+,Male,2026-04-30,Orthopaedics,Outpatient,Routine Checkup,2026-04-30,2026-04-30,No,1463.46,Discharged to Home
+P-00307,65+,Female,21/02/2026,Orthopaedics,Inpatient,Type 2 Diabetes,2026-02-21,2026-02-28,No,69523.93,Discharged to Home
+P-00125,0-17,Female,2026-03-18,General Medicine,Outpatient,Gastroenteritis,2026-03-18,2026-03-18,No,1241.82,Discharged to Home
+P-00206,0-17,Male,2026-04-24,Neurology,Inpatient,Hypertension,2026-04-24,2026-04-27,No,54528.6,Discharged to Home
+P-00273,51-65,Female,2025-04-11,Cardiology,Outpatient,Gastroenteritis,2025-04-11,2025-04-11,No,843.17,Discharged to Home
+P-00287,51-65,Female,2025-12-14,Neurology,Emergency,Type 2 Diabetes,2025-12-14,2025-12-15,No,17573.88,Discharged to Home
+P-00164,51-65,Female,2025-07-16,Orthopaedics,Outpatient,Routine Checkup,2025-07-16,2025-07-16,No,1244.19,Discharged to Home
+P-00136,36-50,Male,2026-03-09,Orthopaedics,Outpatient,Fracture,2026-03-09,2026-03-09,No,1348.4,Discharged to Home
+P-00219,0-17,Female,2025-09-13,Neurology,Inpatient,Type 2 Diabetes,2025-09-13,2025-09-19,Yes,66680.69,Discharged to Home
+P-00214,36-50,Female,2025-04-11,Cardiology,Inpatient,Hypertension,2025-04-11,2025-04-18,No,70594.44,Referred Out
+P-00349,65+,Male,2025-04-06,Neurology,Inpatient,Acute Bronchitis,2025-04-06,2025-04-10,No,39654.7,Discharged to Home
+P-00143,51-65,Male,2026-02-21,Emergency,Emergency,Routine Checkup,2026-02-21,2026-02-23,Yes,27768.67,Discharged to Home
+P-00155,36-50,Male,2026-02-15,Cardiology,Emergency,Asthma,2026-02-15,2026-02-17,No,26242.36,Discharged to Home
+P-00198,65+,Male,03/01/2025,Emergency,Inpatient,Fracture,2025-01-03,2025-01-10,No,68383.34,Transferred
+P-00338,51-65,Other,2026-04-11,General Medicine,Emergency,Gastroenteritis,2026-04-11,2026-04-12,No,21404.42,Discharged to Home
+P-00279,65+,Female,2026-05-14,Orthopaedics,Outpatient,Acute Bronchitis,2026-05-14,2026-05-14,No,790.31,Discharged to Home
+P-00176,51-65,Female,2025-08-11,Cardiology,Outpatient,Hypertension,2025-08-11,2025-08-11,No,1466.31,Discharged to Home
+P-00292,36-50,Female,2025-11-18,Cardiology,Inpatient,Hypertension,2025-11-18,2025-11-24,No,59386.35,Discharged to Home
+P-00250,36-50,Female,2026-05-04,Pediatrics,Outpatient,Asthma,2026-05-04,2026-05-04,No,1720.45,Discharged to Home
+P-00115,36-50,Male,2026-06-05,Cardiology,Emergency,Asthma,2026-06-05,2026-06-05,No,12344.41,Discharged to Home
+P-00118,36-50,Female,2025-03-11,Oncology,Emergency,Acute Bronchitis,2025-03-11,2025-03-13,No,26448.49,Discharged to Home
+P-00204,36-50,Other,03/05/2025,Pediatrics,Outpatient,Acute Bronchitis,2025-05-03,2025-05-03,No,1628.74,Discharged to Home
+P-00249,18-35,Female,2025-02-10,Pediatrics,Outpatient,Type 2 Diabetes,2025-02-10,2025-02-10,No,1478.31,Discharged to Home
+P-00208,18-35,Male,2026-06-20,General Medicine,Emergency,Fracture,2026-06-20,2026-06-21,No,19210.42,Discharged to Home
+P-00153,18-35,male,2025-11-18,Orthopaedics,Outpatient,Fracture,2025-11-18,2025-11-18,No,1064.58,Discharged to Home
+P-00202,0-17,Male,2025-05-15,Oncology,Outpatient,Fracture,2025-05-15,2025-05-15,No,1154.34,Discharged to Home
+P-00218,18-35,Male,2025-11-20,Neurology,Outpatient,Type 2 Diabetes,2025-11-20,2025-11-20,No,1314.32,Discharged to Home
+P-00103,51-65,F,2026-04-15,Pediatrics,Outpatient,Type 2 Diabetes,2026-04-15,2026-04-15,No,1364.75,Discharged to Home
+P-00119,65+,Female,2025-08-07,Pediatrics,Outpatient,Fracture,2025-08-07,2025-08-07,No,1647.97,Discharged to Home
+P-00134,51-65,Male,2025-12-24,Cardiology,Outpatient,Acute Bronchitis,2025-12-24,2025-12-24,No,1132.87,Discharged to Home
+P-00195,36-50,Male,2025-10-19,Orthopaedics,Inpatient,Routine Checkup,2025-10-19,2025-10-23,No,58324.18,Discharged to Home
+P-00314,36-50,Male,2025-11-06,Pediatrics,Outpatient,,2025-11-06,2025-11-06,No,1458.94,Discharged to Home
+P-00271,36-50,Male,03/11/2025,Oncology,Outpatient,Type 2 Diabetes,2025-11-03,2025-11-03,No,1284.58,Discharged to Home
+P-00341,18-35,Male,2025-05-18,General Medicine,Outpatient,,2025-05-18,2025-05-18,No,1333.27,Discharged to Home
+P-00328,0-17,Female,2025-04-20,Oncology,Inpatient,Asthma,2025-04-20,2025-04-25,No,56196.22,Discharged to Home
+P-00170,18-35,Male,2025-10-16,Pediatrics,Inpatient,Acute Bronchitis,2025-10-16,2025-10-22,No,76865.29,Discharged to Home
+P-00284,18-35,Male,2025-12-18,Orthopaedics,Outpatient,Fracture,2025-12-18,2025-12-18,No,1366.98,Discharged to Home
+P-00230,36-50,Other,2026-05-16,General Medicine,Outpatient,Hypertension,2026-05-16,2026-05-16,No,1059.17,Discharged to Home
+P-00124,36-50,Female,2026-03-10,Neurology,Emergency,Fracture,2026-03-10,2026-03-12,No,28253.21,Admitted
+P-00112,36-50,Female,2025-01-04,General Medicine,Outpatient,Asthma,2025-01-04,2025-01-04,No,1007.86,Discharged to Home
+P-00264,51-65,Male,2025-09-26,Orthopaedics,Outpatient,Routine Checkup,2025-09-26,2025-09-26,No,1447.92,Discharged to Home
+P-00242,18-35,Male,2026-03-14,Pediatrics,Inpatient,Hypertension,2026-03-14,2026-03-18,No,33442.84,Discharged to Home
+P-00129,18-35,Male,2025-03-19,Oncology,Outpatient,Asthma,2025-03-19,2025-03-19,No,1139.31,Discharged to Home
+P-00240,51-65,Female,2025-02-06,Neurology,Inpatient,Chest Pain,2025-02-06,2025-02-13,No,76201.88,Admitted
+P-00250,18-35,Male,2025-06-01,Emergency,Inpatient,Asthma,2025-06-01,2025-06-06,No,62458.39,Discharged to Home
+P-00111,36-50,MALE,2025-11-12,General Medicine,Emergency,Hypertension,2025-11-12,2025-11-12,No,17026.55,Discharged to Home
+P-00331,36-50,Male,2026-01-02,Orthopaedics,Outpatient,Acute Bronchitis,2026-01-02,2026-01-02,No,,Discharged to Home
+P-00271,18-35,Female,2025-04-16,General Medicine,Outpatient,Gastroenteritis,2025-04-16,2025-04-16,No,1936.75,Discharged to Home
+P-00350,36-50,Female,2025-06-08,Orthopaedics,Inpatient,Asthma,2025-06-08,2025-06-13,No,64245.86,Admitted
+P-00350,51-65,Male,2025-07-01,Emergency,Outpatient,Hypertension,2025-07-01,2025-07-01,No,2144.74,Discharged to Home
+P-00146,18-35,Female,2025-12-07,Neurology,Outpatient,Gastroenteritis,2025-12-07,2025-12-07,No,1878.42,Discharged to Home
+P-00306,65+,Male,2025-09-12,General Medicine,Inpatient,Asthma,2025-09-12,2025-09-15,No,51515.26,Discharged to Home
+P-00302,18-35,Male,2025-04-21,Emergency,Inpatient,Hypertension,2025-04-21,2025-04-28,Yes,57159.6,Discharged to Home
+P-00320,65+,Male,2026-04-27,Orthopaedics,Inpatient,Acute Bronchitis,2026-04-27,2026-04-30,Yes,59720.33,Admitted
+P-00310,36-50,Female,2026-04-17,General Medicine,Emergency,Fracture,2026-04-17,2026-04-18,No,29087.09,Discharged to Home
+P-00311,51-65,Female,2025-08-22,Orthopaedics,Emergency,Hypertension,2025-08-22,2025-08-23,No,27208.97,Expired
+P-00269,51-65,male,2025-07-17,Emergency,Emergency,Chest Pain,2025-07-17,2025-07-19,No,20576.37,Discharged to Home
+P-00172,18-35,Female,2025-03-13,Neurology,Outpatient,Fracture,2025-03-13,2025-03-13,No,1885.34,Discharged to Home
+P-00190,18-35,Male,06/06/2026,Emergency,Inpatient,Chest Pain,2026-06-06,2026-06-12,No,63156.93,Discharged to Home
+P-00341,36-50,Female,2025-01-29,Cardiology,Outpatient,Fracture,2025-01-29,2025-01-29,No,1254.55,Discharged to Home
+P-00146,36-50,Female,29/09/2025,Cardiology,Outpatient,Type 2 Diabetes,2025-09-29,2025-09-29,No,993.98,Discharged to Home
+P-00253,65+,Male,2026-03-21,General Medicine,Outpatient,Chest Pain,2026-03-21,2026-03-21,No,1530.83,Discharged to Home
+P-00212,0-17,Other,2026-06-08,Cardiology,Outpatient,Gastroenteritis,2026-06-08,2026-06-08,No,1112.85,Discharged to Home
+P-00331,51-65,M,2025-07-14,General Medicine,Emergency,Hypertension,2025-07-14,2025-07-14,No,19022.5,Discharged to Home
+P-00282,36-50,Female,2026-03-23,Cardiology,Outpatient,Acute Bronchitis,2026-03-23,2026-03-23,No,1260.76,Discharged to Home
+P-00194,36-50,Male,2026-03-18,Cardiology,Outpatient,Chest Pain,2026-03-18,2026-03-18,No,1876.4,Discharged to Home
+P-00260,36-50,Male,2025-11-18,Oncology,Outpatient,Type 2 Diabetes,2025-11-18,2025-11-18,No,857.37,Discharged to Home
+P-00285,51-65,Male,2025-11-04,Pediatrics,Outpatient,Fracture,2025-11-04,2025-11-04,No,1077.76,Discharged to Home
+P-00271,18-35,Female,2026-02-23,General Medicine,Inpatient,Gastroenteritis,2026-02-23,2026-02-25,No,43740.59,Discharged to Home
+P-00279,51-65,Male,2025-10-30,Pediatrics,Outpatient,Asthma,2025-10-30,2025-10-30,No,1304.38,Discharged to Home
+P-00150,18-35,Female,2026-03-07,Oncology,Emergency,Gastroenteritis,2026-03-07,2026-03-09,,22716.28,Discharged to Home
+P-00274,65+,Male,2025-06-28,Pediatrics,Outpatient,Fracture,2025-06-28,2025-06-28,No,1565.58,Discharged to Home
+P-00204,18-35,Male,2025-01-01,General Medicine,Outpatient,Fracture,2025-01-01,2025-01-01,,765.58,Discharged to Home
+P-00154,65+,Female,2026-03-17,Neurology,Outpatient,Chest Pain,2026-03-17,2026-03-17,No,1967.64,Discharged to Home
+P-00220,18-35,Male,2026-03-29,Emergency,Inpatient,Acute Bronchitis,2026-03-29,2026-04-04,Yes,60913.11,Transferred
+P-00231,36-50,Female,2026-04-30,Neurology,Inpatient,Asthma,2026-04-30,2026-05-02,No,45993.52,Discharged to Home
+P-00269,51-65,Male,2025-03-28,General Medicine,Outpatient,Chest Pain,2025-03-28,2025-03-28,No,899.04,Discharged to Home
+P-00124,18-35,Male,2025-08-29,Oncology,Emergency,Fracture,2025-08-29,2025-08-29,No,,Discharged to Home
+P-00158,36-50,Female,2025-07-23,Orthopaedics,Inpatient,Hypertension,2025-07-23,2025-07-25,No,,Discharged to Home
+P-00112,18-35,Female,2025-09-08,Emergency,Outpatient,Type 2 Diabetes,2025-09-08,2025-09-08,No,1899.67,Discharged to Home
+P-00217,36-50,Female,2026-03-01,Oncology,Outpatient,Acute Bronchitis,2026-03-01,2026-03-01,No,1531.18,Discharged to Home
+P-00284,0-17,Female,2026-01-29,Emergency,Outpatient,Gastroenteritis,2026-01-29,2026-01-29,No,1095.99,Discharged to Home
+P-00163,36-50,Male,01/06/2025,Oncology,Outpatient,Hypertension,2025-06-01,2025-06-01,No,1008.44,Discharged to Home
+P-00329,36-50,Male,2025-04-20,Neurology,Inpatient,Gastroenteritis,2025-04-20,2025-04-24,No,61902.31,Discharged to Home
+P-00157,0-17,Female,2025-06-30,Neurology,Inpatient,Routine Checkup,2025-06-30,2025-07-04,No,68812.71,Discharged to Home
+P-00113,18-35,Female,2025-09-13,Neurology,Inpatient,Type 2 Diabetes,2025-09-13,2025-09-18,Yes,59145.52,Discharged to Home
+P-00217,65+,Male,2025-05-17,Neurology,Outpatient,Routine Checkup,2025-05-17,2025-05-17,No,1722.6,Discharged to Home
+P-00271,51-65,Female,2026-06-28,Pediatrics,Inpatient,Chest Pain,2026-06-28,2026-07-05,No,71397.04,Discharged to Home
+P-00344,65+,Male,2026-03-30,Pediatrics,Inpatient,Gastroenteritis,2026-03-30,2026-04-03,Yes,62468.02,Transferred
+P-00313,18-35,female,2026-04-02,Orthopaedics,Outpatient,Routine Checkup,2026-04-02,2026-04-02,No,1321.85,Discharged to Home
+P-00216,36-50,Male,2025-09-23,Neurology,Outpatient,Acute Bronchitis,2025-09-23,2025-09-23,No,1427.75,Discharged to Home
+P-00316,18-35,Female,11/10/2025,Neurology,Outpatient,Routine Checkup,2025-10-11,2025-10-11,No,1182.44,Discharged to Home
+P-00261,18-35,Female,2025-09-02,General Medicine,Inpatient,Routine Checkup,2025-09-02,2025-09-08,Yes,70350.5,Discharged to Home
+P-00120,65+,Male,2025-10-20,Orthopaedics,Inpatient,Fracture,2025-10-20,2025-10-28,No,76352.63,Discharged to Home
+P-00186,0-17,Male,2025-11-24,Pediatrics,Outpatient,Type 2 Diabetes,2025-11-24,2025-11-24,No,998.55,Discharged to Home
+P-00136,0-17,Male,2025-06-04,Orthopaedics,Emergency,Gastroenteritis,2025-06-04,2025-06-05,No,19812.71,Discharged to Home
+P-00278,18-35,Female,2025-06-06,Oncology,Inpatient,Acute Bronchitis,2025-06-06,2025-06-11,No,68253.27,Discharged to Home
+P-00117,18-35,Male,01/03/2026,Emergency,Outpatient,Chest Pain,2026-03-01,2026-03-01,No,1917.39,Discharged to Home
+P-00239,18-35,Female,2026-04-23,Emergency,Outpatient,Hypertension,2026-04-23,2026-04-23,No,1847.18,Discharged to Home
+P-00153,51-65,Male,2026-03-07,Emergency,Inpatient,Hypertension,2026-03-07,2026-03-12,No,55219.4,Transferred
+P-00320,18-35,Male,2026-01-25,Emergency,Emergency,Hypertension,2026-01-25,2026-01-27,No,28402.25,Discharged to Home
+P-00342,0-17,Male,2025-12-27,General Medicine,Outpatient,Gastroenteritis,2025-12-27,2025-12-27,No,1729.26,Discharged to Home
+P-00319,18-35,Female,2026-03-06,Pediatrics,Outpatient,Acute Bronchitis,2026-03-06,2026-03-06,No,1168.84,Discharged to Home
+P-00225,65+,Female,2025-08-13,General Medicine,Outpatient,Gastroenteritis,2025-08-13,2025-08-13,No,1428.33,Discharged to Home
+P-00225,36-50,Female,2025-01-30,Emergency,Outpatient,Chest Pain,2025-01-30,2025-01-30,No,,Discharged to Home
+P-00272,18-35,Female,2026-02-19,Oncology,Inpatient,Asthma,2026-02-19,2026-03-01,Yes,100850.3,Transferred
+P-00316,0-17,Female,2026-04-24,Orthopaedics,Outpatient,Hypertension,2026-04-24,2026-04-24,No,1772.28,Discharged to Home
+P-00333,18-35,Female,2026-02-08,Pediatrics,Inpatient,Hypertension,2026-02-08,2026-02-10,No,36872.98,Discharged to Home
+P-00122,65+,Female,2026-03-15,Orthopaedics,Outpatient,Routine Checkup,2026-03-15,2026-03-15,No,1575.92,Discharged to Home
+P-00147,51-65,Male,2025-02-21,General Medicine,Inpatient,Gastroenteritis,2025-02-21,2025-02-27,Yes,81224.41,Discharged to Home
+P-00184,0-17,Male,2025-08-05,Emergency,Inpatient,Chest Pain,2025-08-05,2025-08-08,No,44308.09,Discharged to Home
+P-00187,0-17,Male,2026-01-24,General Medicine,Outpatient,Gastroenteritis,2026-01-24,2026-01-24,No,1482.02,Discharged to Home
+P-00165,36-50,Female,2025-03-25,Emergency,Inpatient,Hypertension,2025-03-25,2025-03-31,No,57340.75,Discharged to Home
+P-00292,51-65,Female,2025-02-23,General Medicine,Outpatient,,2025-02-23,2025-02-23,No,1597.92,Discharged to Home
+P-00267,65+,Male,2025-03-12,Neurology,Outpatient,Hypertension,2025-03-12,2025-03-12,No,1309.89,Discharged to Home
+P-00294,51-65,Male,2025-02-01,Orthopaedics,Outpatient,Acute Bronchitis,2025-02-01,2025-02-01,No,1571.64,Discharged to Home
+P-00315,65+,Male,2025-01-21,Pediatrics,Emergency,Asthma,2025-01-21,2025-01-21,No,18759.72,Discharged to Home
+P-00162,65+,Male,2025-05-10,Emergency,Emergency,Type 2 Diabetes,2025-05-10,2025-05-10,,17697.09,Discharged to Home
+P-00245,51-65,Female,2025-08-12,Emergency,Inpatient,Fracture,2025-08-12,2025-08-15,Yes,57869.01,Discharged to Home
+P-00297,0-17,Male,2026-01-13,Orthopaedics,Inpatient,Type 2 Diabetes,2026-01-13,2026-01-17,No,57685.53,Discharged to Home
+P-00300,51-65,Male,2025-06-17,General Medicine,Outpatient,Type 2 Diabetes,2025-06-17,2025-06-17,No,,Discharged to Home
+P-00249,36-50,Male,2025-01-27,General Medicine,Inpatient,Gastroenteritis,2025-01-27,2025-01-31,No,35820.91,Discharged to Home
+P-00202,65+,Male,2025-07-23,Cardiology,Outpatient,Acute Bronchitis,2025-07-23,2025-07-23,No,1876.19,Discharged to Home
+P-00127,36-50,Male,2025-11-05,Neurology,Outpatient,Type 2 Diabetes,2025-11-05,2025-11-05,No,1657.08,Discharged to Home
+P-00304,36-50,Male,2025-02-12,General Medicine,Outpatient,Gastroenteritis,2025-02-12,2025-02-12,No,999.43,Discharged to Home
+P-00270,36-50,Female,2026-01-15,Cardiology,Inpatient,Chest Pain,2026-01-15,2026-01-18,No,46391.75,Discharged to Home
+P-00104,0-17,Female,2026-03-07,Neurology,Outpatient,Routine Checkup,2026-03-07,2026-03-07,No,1984.19,Discharged to Home
+P-00128,65+,Female,2026-03-20,General Medicine,Inpatient,Routine Checkup,2026-03-20,2026-03-25,No,62184.44,Discharged to Home
+P-00282,51-65,Female,2025-06-06,Emergency,Inpatient,Asthma,2025-06-06,2025-06-08,No,35263.18,Discharged to Home
+P-00288,51-65,Female,2026-06-19,Oncology,Inpatient,Fracture,2026-06-19,2026-06-26,No,66530.26,Discharged to Home
+P-00258,18-35,Male,2026-05-11,Emergency,Emergency,Gastroenteritis,2026-05-11,2026-05-12,No,15974.84,Discharged to Home
+P-00312,65+,Male,2025-10-02,General Medicine,Emergency,Acute Bronchitis,2025-10-02,2025-10-03,No,19344.4,Discharged to Home
+P-00313,36-50,Female,2025-03-30,General Medicine,Emergency,Routine Checkup,2025-03-30,2025-03-31,No,25301.74,Discharged to Home
+P-00163,36-50,Female,2026-04-21,Pediatrics,Inpatient,Gastroenteritis,2026-04-21,2026-04-26,Yes,60844.56,Discharged to Home
+P-00187,65+,Female,2025-01-30,Emergency,Outpatient,Chest Pain,2025-01-30,2025-01-30,,1295.14,Discharged to Home
+P-00147,36-50,Male,2026-05-15,Orthopaedics,Inpatient,Chest Pain,2026-05-15,2026-05-20,No,67468.01,Discharged to Home
+P-00305,18-35,Female,2025-09-22,General Medicine,Outpatient,Fracture,2025-09-22,2025-09-22,No,1376.89,Discharged to Home
+P-00326,18-35,Female,2025-10-10,Pediatrics,Outpatient,Hypertension,2025-10-10,2025-10-10,No,900.95,Discharged to Home
+P-00233,18-35,Female,2025-07-15,Cardiology,Inpatient,Acute Bronchitis,2025-07-15,2025-07-18,No,46087.74,Transferred
+P-00285,51-65,Female,2026-02-21,Emergency,Emergency,Acute Bronchitis,2026-02-21,2026-02-21,No,25768.62,Discharged to Home
+P-00277,0-17,Female,2026-05-03,Oncology,Emergency,Routine Checkup,2026-05-03,2026-05-03,No,,Discharged to Home
+P-00215,36-50,Male,2025-01-18,Cardiology,Outpatient,Fracture,2025-01-18,2025-01-18,No,1321.75,Discharged to Home
+P-00157,65+,Female,2026-02-19,Oncology,Outpatient,Acute Bronchitis,2026-02-19,2026-02-19,No,1398.77,Discharged to Home
+P-00179,65+,Male,2026-01-13,Emergency,Outpatient,Chest Pain,2026-01-13,2026-01-13,No,1508.39,Discharged to Home
+P-00209,36-50,Female,2025-12-05,General Medicine,Outpatient,Routine Checkup,2025-12-05,2025-12-05,,1021.54,Discharged to Home
+P-00170,51-65,Female,2025-11-10,General Medicine,Outpatient,Acute Bronchitis,2025-11-10,2025-11-10,No,1575.49,Discharged to Home
+P-00131,51-65,Male,2025-07-17,General Medicine,Emergency,Type 2 Diabetes,2025-07-17,2025-07-17,No,18391.89,Discharged to Home
+P-00291,65+,Female,2025-07-09,Orthopaedics,Outpatient,Acute Bronchitis,2025-07-09,2025-07-09,No,2051.19,Discharged to Home
+P-00290,65+,Female,2026-05-11,General Medicine,Inpatient,Fracture,2026-05-11,2026-05-16,No,59018.96,Transferred
+P-00126,51-65,Female,2025-07-18,General Medicine,Inpatient,Acute Bronchitis,2025-07-18,2025-07-27,No,83965.72,Discharged to Home
+P-00193,0-17,Male,2025-07-03,General Medicine,Outpatient,Hypertension,2025-07-03,2025-07-03,No,1908.08,Discharged to Home
+P-00282,36-50,Male,2025-05-10,General Medicine,Outpatient,Hypertension,2025-05-10,2025-05-10,No,1053.56,Discharged to Home
+P-00350,36-50,Male,2025-02-25,Pediatrics,Outpatient,Fracture,2025-02-25,2025-02-25,No,1924.71,Discharged to Home
+P-00279,36-50,Male,2025-05-10,Oncology,Outpatient,Routine Checkup,2025-05-10,2025-05-10,No,1703.44,Discharged to Home
+P-00127,65+,Female,2025-01-13,Pediatrics,Outpatient,Fracture,2025-01-13,2025-01-13,No,863.65,Discharged to Home
+P-00221,36-50,Female,2026-05-06,Emergency,Inpatient,Chest Pain,2026-05-06,2026-05-11,No,47159.51,Discharged to Home
+P-00148,51-65,Female,2025-02-22,General Medicine,Outpatient,Routine Checkup,2025-02-22,2025-02-22,No,1283.89,Discharged to Home
+P-00130,0-17,Male,2025-03-08,Emergency,Outpatient,Routine Checkup,2025-03-08,2025-03-08,No,1543.58,Discharged to Home
+P-00119,18-35,Male,2025-02-24,Orthopaedics,Inpatient,Asthma,2025-02-24,2025-03-02,No,69125.39,Discharged to Home
+P-00308,36-50,Female,2025-11-08,Cardiology,Outpatient,Acute Bronchitis,2025-11-08,2025-11-08,No,1011.08,Discharged to Home
+P-00131,36-50,Male,2026-03-03,Pediatrics,Emergency,Acute Bronchitis,2026-03-03,2026-03-04,No,20473.63,Discharged to Home
+P-00299,65+,Female,20/06/2026,Emergency,Inpatient,Routine Checkup,2026-06-20,2026-06-25,Yes,59977.66,Admitted
+P-00333,18-35,male,2026-03-30,General Medicine,Inpatient,Gastroenteritis,2026-03-30,2026-04-04,No,76170.22,Discharged to Home
+P-00179,51-65,Female,2025-03-03,Pediatrics,Outpatient,Type 2 Diabetes,2025-03-03,2025-03-03,,916.76,Discharged to Home
+P-00343,0-17,Male,2025-08-01,Oncology,Inpatient,Acute Bronchitis,2025-08-01,2025-08-07,Yes,68109.06,Discharged to Home
+P-00168,36-50,Female,2025-03-25,Orthopaedics,Inpatient,Acute Bronchitis,2025-03-25,2025-03-28,No,42707.72,Discharged to Home
+P-00145,18-35,Male,18/03/2025,Orthopaedics,Outpatient,Hypertension,2025-03-18,2025-03-18,No,,Discharged to Home
+P-00205,18-35,Male,2026-04-07,Oncology,Outpatient,Routine Checkup,2026-04-07,2026-04-07,No,1101.05,Discharged to Home
+P-00175,0-17,Female,2025-02-03,Orthopaedics,Outpatient,Fracture,2025-02-03,2025-02-03,No,1710.87,Discharged to Home
+P-00281,51-65,Female,2025-10-17,Oncology,Outpatient,Routine Checkup,2025-10-17,2025-10-17,No,1387.99,Discharged to Home
+P-00119,18-35,Female,2025-08-28,General Medicine,Emergency,Acute Bronchitis,2025-08-28,2025-08-29,No,21588.26,Discharged to Home
+P-00209,36-50,Female,2025-04-28,Pediatrics,Outpatient,Acute Bronchitis,2025-04-28,2025-04-28,No,1954.39,Discharged to Home
+P-00266,51-65,Male,2025-06-02,General Medicine,Inpatient,Asthma,2025-06-02,2025-06-06,No,49995.68,Discharged to Home
+P-00119,65+,Female,2025-03-03,Orthopaedics,Inpatient,Fracture,2025-03-03,2025-03-09,No,54446.42,Discharged to Home
+P-00253,51-65,Male,2025-10-23,Emergency,Outpatient,Type 2 Diabetes,2025-10-23,2025-10-23,No,1074.9,Discharged to Home
+P-00220,0-17,Female,2025-11-08,Oncology,Inpatient,Gastroenteritis,2025-11-08,2025-11-15,Yes,60515.75,Transferred
+P-00342,18-35,Female,2025-10-06,Pediatrics,Outpatient,Routine Checkup,2025-10-06,2025-10-06,No,1196.49,Discharged to Home
+P-00213,65+,Female,2025-03-24,Pediatrics,Inpatient,Hypertension,2025-03-24,2025-03-28,No,62747.27,Discharged to Home
+P-00328,18-35,Female,2026-03-19,Oncology,Inpatient,Chest Pain,2026-03-19,2026-03-27,No,68011.65,Discharged to Home
+P-00255,0-17,Male,2025-09-14,Cardiology,Outpatient,Type 2 Diabetes,2025-09-14,2025-09-14,No,1243.17,Discharged to Home
+P-00159,65+,Female,2025-01-22,Neurology,Emergency,Fracture,2025-01-22,2025-01-23,No,12391.05,Discharged to Home
+P-00248,51-65,Male,2025-02-11,Neurology,Inpatient,Asthma,2025-02-11,2025-02-14,No,50699.52,Discharged to Home
+P-00221,0-17,Other,2026-06-16,Oncology,Outpatient,Routine Checkup,2026-06-16,2026-06-16,No,,Discharged to Home
+P-00335,18-35,Male,2025-10-12,Orthopaedics,Outpatient,Gastroenteritis,2025-10-12,2025-10-12,No,1206.17,Discharged to Home
+P-00263,51-65,Male,2026-05-19,Cardiology,Outpatient,Routine Checkup,2026-05-19,2026-05-19,No,813.0,Discharged to Home
+P-00190,36-50,Female,2026-02-23,General Medicine,Outpatient,Chest Pain,2026-02-23,2026-02-23,No,1669.35,Discharged to Home
+P-00272,18-35,Female,2025-04-18,Neurology,Outpatient,Asthma,2025-04-18,2025-04-18,No,1172.51,Discharged to Home
+P-00185,36-50,Female,2026-02-26,Oncology,Inpatient,Routine Checkup,2026-02-26,2026-02-28,No,34217.19,Discharged to Home
+P-00174,0-17,Male,2026-02-15,Neurology,Inpatient,Hypertension,2026-02-15,2026-02-19,No,53885.18,Discharged to Home
+P-00217,36-50,Male,2025-04-01,General Medicine,Inpatient,Fracture,2025-04-01,2025-04-04,No,52844.69,Discharged to Home
+P-00183,36-50,Male,2025-04-29,Neurology,Outpatient,Gastroenteritis,2025-04-29,2025-04-29,No,1864.91,Discharged to Home
+P-00322,65+,Female,2026-06-11,Neurology,Inpatient,Hypertension,2026-06-11,2026-06-17,Yes,63430.07,Discharged to Home
+P-00269,51-65,Female,2026-04-19,Emergency,Emergency,Hypertension,2026-04-19,2026-04-20,No,22612.01,Discharged to Home
+P-00149,51-65,Female,2026-06-15,General Medicine,Inpatient,Routine Checkup,2026-06-15,2026-06-17,No,37349.37,Discharged to Home
+P-00261,0-17,Male,2026-03-29,Neurology,Emergency,Hypertension,2026-03-29,2026-03-30,No,19066.79,Discharged to Home
+P-00153,51-65,Male,2025-10-01,Pediatrics,Outpatient,Asthma,2025-10-01,2025-10-01,No,885.23,Discharged to Home
+P-00338,0-17,female,2025-10-22,Emergency,Inpatient,Routine Checkup,2025-10-22,2025-10-24,No,47553.48,Discharged to Home
+P-00132,18-35,MALE,2025-01-30,Oncology,Inpatient,Acute Bronchitis,2025-01-30,2025-02-03,Yes,63833.69,Discharged to Home
+P-00282,18-35,Female,2025-06-12,General Medicine,Inpatient,Hypertension,2025-06-12,2025-06-18,Yes,60539.18,Discharged to Home
+P-00242,36-50,Female,2026-02-22,Cardiology,Emergency,Acute Bronchitis,2026-02-22,2026-02-22,No,14015.46,Discharged to Home
+P-00316,65+,Female,2025-04-27,Emergency,Outpatient,Type 2 Diabetes,2025-04-27,2025-04-27,No,1456.44,Discharged to Home
+P-00266,65+,Female,2025-06-07,Emergency,Outpatient,Fracture,2025-06-07,2025-06-07,No,1443.06,Discharged to Home
+P-00231,51-65,Male,2025-10-07,Emergency,Inpatient,Routine Checkup,2025-10-07,2025-10-15,No,78997.66,Discharged to Home
+P-00221,18-35,Female,2025-09-07,Emergency,Inpatient,,2025-09-07,2025-09-14,Yes,65614.82,Discharged to Home
+P-00199,51-65,Male,2025-07-15,Pediatrics,Outpatient,Asthma,2025-07-15,2025-07-15,No,1276.84,Discharged to Home
+P-00322,51-65,Male,2025-03-13,General Medicine,Inpatient,Gastroenteritis,2025-03-13,2025-03-19,No,58621.1,Discharged to Home
+P-00188,0-17,Female,2026-06-04,General Medicine,Outpatient,Hypertension,2026-06-04,2026-06-04,,1307.67,Discharged to Home
+P-00173,18-35,Male,2025-11-02,Neurology,Outpatient,Routine Checkup,2025-11-02,2025-11-02,No,1496.84,Discharged to Home
+P-00322,65+,Other,2025-06-02,Emergency,Outpatient,Routine Checkup,2025-06-02,2025-06-02,No,1954.44,Discharged to Home
+P-00189,65+,Female,2025-12-07,Pediatrics,Outpatient,,2025-12-07,2025-12-07,No,1210.13,Discharged to Home
+P-00217,36-50,Female,2025-11-26,Neurology,Outpatient,Acute Bronchitis,2025-11-26,2025-11-26,No,816.02,Discharged to Home
+P-00279,51-65,Male,2025-09-02,Pediatrics,Inpatient,Gastroenteritis,2025-09-02,2025-09-06,No,63469.38,Discharged to Home
+P-00160,36-50,Female,2026-02-25,Cardiology,Inpatient,Chest Pain,2026-02-25,2026-03-01,No,62369.27,Discharged to Home
+P-00291,51-65,Female,2026-04-30,Oncology,Outpatient,Gastroenteritis,2026-04-30,2026-04-30,No,1122.76,Discharged to Home
+P-00199,18-35,Male,2025-06-05,Emergency,Outpatient,Hypertension,2025-06-05,2025-06-05,No,1321.06,Discharged to Home
+P-00133,36-50,Female,2026-05-30,Pediatrics,Emergency,Chest Pain,2026-05-30,2026-06-01,No,26073.88,Discharged to Home
+P-00323,51-65,Female,2025-04-13,Neurology,Outpatient,Routine Checkup,2025-04-13,2025-04-13,No,1751.59,Discharged to Home
+P-00126,36-50,Female,2026-06-23,Emergency,Inpatient,Hypertension,2026-06-23,2026-06-27,No,51718.32,Transferred
+P-00285,18-35,Female,2025-05-28,Emergency,Outpatient,Asthma,2025-05-28,2025-05-28,No,1711.54,Discharged to Home
+P-00120,65+,Male,2026-04-26,Neurology,Inpatient,Fracture,2026-04-26,2026-04-30,No,52537.91,Discharged to Home
+P-00187,36-50,Female,2026-02-12,Oncology,Inpatient,,2026-02-12,2026-02-15,No,51151.12,Discharged to Home
+P-00319,0-17,Male,2025-12-03,Neurology,Outpatient,Gastroenteritis,2025-12-03,2025-12-03,,1392.53,Discharged to Home
+P-00345,18-35,Female,2025-11-21,Oncology,Outpatient,Routine Checkup,2025-11-21,2025-11-21,No,1669.75,Discharged to Home
+P-00324,36-50,Female,2025-02-06,Pediatrics,Outpatient,Type 2 Diabetes,2025-02-06,2025-02-06,No,1068.89,Discharged to Home
+P-00161,36-50,Male,2025-10-22,Orthopaedics,Outpatient,Type 2 Diabetes,2025-10-22,2025-10-22,No,501.52,Discharged to Home
+P-00212,18-35,Female,2025-04-11,Neurology,Outpatient,Type 2 Diabetes,2025-04-11,2025-04-11,No,1659.42,Discharged to Home
+P-00214,51-65,Female,2025-06-20,Oncology,Inpatient,Fracture,2025-06-20,2025-06-24,No,45672.0,Discharged to Home
+P-00332,36-50,Female,2025-01-30,Cardiology,Inpatient,Chest Pain,2025-01-30,2025-02-02,No,52752.92,Discharged to Home
+P-00304,65+,Female,27/02/2025,General Medicine,Inpatient,Chest Pain,2025-02-27,2025-03-03,No,47793.07,Discharged to Home
+P-00196,36-50,Male,2026-03-18,Orthopaedics,Emergency,Acute Bronchitis,2026-03-18,2026-03-20,No,26801.5,Discharged to Home
+P-00236,36-50,Female,2026-02-26,Pediatrics,Inpatient,Asthma,2026-02-26,2026-03-02,No,49286.36,Discharged to Home
+P-00144,18-35,Male,2025-06-29,Cardiology,Inpatient,Gastroenteritis,2025-06-29,2025-07-06,Yes,75018.58,Discharged to Home
+P-00259,0-17,Male,2025-09-04,Emergency,Outpatient,Asthma,2025-09-04,2025-09-04,No,1379.17,Discharged to Home
+P-00160,36-50,Male,2026-04-18,Oncology,Inpatient,Fracture,2026-04-18,2026-04-25,No,77109.64,Discharged to Home
+P-00218,51-65,Female,2025-09-19,Oncology,Outpatient,Hypertension,2025-09-19,2025-09-19,No,1373.75,Discharged to Home
+P-00331,18-35,Female,2026-04-22,General Medicine,Inpatient,Asthma,2026-04-22,2026-04-28,No,71395.8,Discharged to Home
+P-00119,65+,Female,2026-03-29,General Medicine,Outpatient,Fracture,2026-03-29,2026-03-29,No,2071.88,Discharged to Home
+P-00264,0-17,Female,2026-03-11,Oncology,Inpatient,Fracture,2026-03-11,2026-03-18,Yes,62493.5,Discharged to Home
+P-00217,18-35,Male,2025-11-06,Orthopaedics,Inpatient,Gastroenteritis,2025-11-06,2025-11-12,Yes,66263.46,Discharged to Home
+P-00319,18-35,Male,2026-05-10,Cardiology,Inpatient,Acute Bronchitis,2026-05-10,2026-05-16,No,74881.98,Transferred
+P-00198,0-17,Male,2026-01-03,Pediatrics,Outpatient,Fracture,2026-01-03,2026-01-03,No,1118.05,Discharged to Home
+P-00280,51-65,Female,2025-10-30,Cardiology,Inpatient,Gastroenteritis,2025-10-30,2025-11-05,No,49777.45,Discharged to Home
+P-00171,51-65,M,2025-01-09,Pediatrics,Outpatient,Hypertension,2025-01-09,2025-01-09,No,1209.28,Discharged to Home
+P-00334,51-65,MALE,2026-05-24,Neurology,Inpatient,Fracture,2026-05-24,2026-05-29,No,,Discharged to Home
+P-00299,65+,Female,2025-08-24,Pediatrics,Inpatient,Chest Pain,2025-08-24,2025-08-31,No,78803.11,Discharged to Home
+P-00157,36-50,Female,2025-07-14,Pediatrics,Outpatient,Fracture,2025-07-14,2025-07-14,No,1307.87,Discharged to Home
+P-00274,36-50,Male,2025-05-21,Oncology,Inpatient,Type 2 Diabetes,2025-05-21,2025-05-29,Yes,68984.21,Transferred
+P-00332,18-35,Female,2025-02-10,General Medicine,Outpatient,Routine Checkup,2025-02-10,2025-02-10,No,1730.09,Discharged to Home
+P-00109,51-65,Female,2026-01-09,Oncology,Outpatient,Asthma,2026-01-09,2026-01-09,No,690.18,Discharged to Home
+P-00124,36-50,Male,2025-10-30,General Medicine,Outpatient,Gastroenteritis,2025-10-30,2025-10-30,No,1246.31,Discharged to Home
+P-00145,51-65,Male,2025-07-25,Orthopaedics,Emergency,Chest Pain,2025-07-25,2025-07-27,No,29658.64,Discharged to Home
+P-00236,0-17,Male,2026-05-29,General Medicine,Inpatient,Asthma,2026-05-29,2026-06-03,No,61108.38,Transferred
+P-00166,36-50,Male,2026-05-09,Neurology,Outpatient,Fracture,2026-05-09,2026-05-09,No,1442.8,Discharged to Home
+P-00292,51-65,Female,2025-12-13,Neurology,Inpatient,Type 2 Diabetes,2025-12-13,2025-12-19,Yes,69814.48,Discharged to Home
+P-00220,36-50,Female,2025-03-19,Orthopaedics,Inpatient,Acute Bronchitis,2025-03-19,2025-03-23,No,70282.07,Referred Out
+P-00321,36-50,Female,2026-02-11,Neurology,Outpatient,Chest Pain,2026-02-11,2026-02-11,No,1288.44,Discharged to Home
+P-00124,51-65,Male,2026-02-09,Cardiology,Outpatient,Fracture,2026-02-09,2026-02-09,No,1196.14,Discharged to Home
+P-00238,0-17,Male,2025-05-07,Emergency,Outpatient,Chest Pain,2025-05-07,2025-05-07,No,577.29,Discharged to Home
+P-00273,65+,Male,2025-09-26,Pediatrics,Outpatient,Gastroenteritis,2025-09-26,2025-09-26,No,1508.21,Discharged to Home
+P-00311,18-35,Male,16/01/2026,Cardiology,Outpatient,Acute Bronchitis,2026-01-16,2026-01-16,No,915.98,Discharged to Home
+P-00221,0-17,Male,2025-01-26,Pediatrics,Outpatient,Chest Pain,2025-01-26,2025-01-26,No,1729.57,Discharged to Home
+P-00335,36-50,Female,2025-08-15,Oncology,Outpatient,Type 2 Diabetes,2025-08-15,2025-08-15,No,1147.86,Discharged to Home
+P-00263,65+,Male,2026-04-21,Oncology,Outpatient,Fracture,2026-04-21,2026-04-21,No,1039.82,Discharged to Home
+P-00267,18-35,Female,2026-02-23,Cardiology,Emergency,Asthma,2026-02-23,2026-02-24,No,23440.31,Expired
+P-00112,18-35,Male,2025-02-08,General Medicine,Outpatient,Routine Checkup,2025-02-08,2025-02-08,No,718.9,Discharged to Home
+P-00130,65+,Female,2025-04-10,Orthopaedics,Inpatient,Asthma,2025-04-10,2025-04-15,No,47618.98,Discharged to Home
+P-00200,18-35,Male,2026-04-10,General Medicine,Inpatient,Gastroenteritis,2026-04-10,2026-04-14,No,52416.52,Discharged to Home
+P-00251,0-17,Male,2025-06-08,Emergency,Outpatient,Type 2 Diabetes,2025-06-08,2025-06-08,No,1004.49,Discharged to Home
+P-00314,65+,Female,2026-05-17,Pediatrics,Inpatient,Gastroenteritis,2026-05-17,2026-05-20,No,50050.43,Transferred
+P-00341,51-65,Male,2025-10-14,Cardiology,Emergency,Chest Pain,2025-10-14,2025-10-14,,21156.29,Discharged to Home
+P-00156,0-17,Male,2026-03-31,Emergency,Outpatient,Acute Bronchitis,2026-03-31,2026-03-31,No,2287.34,Discharged to Home
+P-00319,0-17,Male,2026-01-07,Cardiology,Inpatient,Chest Pain,2026-01-07,2026-01-15,No,72357.62,Discharged to Home
+P-00240,36-50,Female,2026-01-03,Cardiology,Inpatient,Gastroenteritis,2026-01-03,2026-01-10,No,63099.1,Discharged to Home
+P-00171,36-50,Male,2025-07-14,Cardiology,Emergency,Routine Checkup,2025-07-14,2025-07-14,No,23687.08,Discharged to Home
+P-00124,51-65,Female,2025-08-06,Oncology,Outpatient,Hypertension,2025-08-06,2025-08-06,No,1297.29,Discharged to Home
+P-00113,18-35,Female,2025-12-08,Orthopaedics,Inpatient,Asthma,2025-12-08,2025-12-14,No,59646.85,Discharged to Home
+P-00302,36-50,Female,2025-07-30,Cardiology,Outpatient,Acute Bronchitis,2025-07-30,2025-07-30,No,965.65,Discharged to Home
+P-00251,0-17,Female,2025-08-10,Neurology,Outpatient,Acute Bronchitis,2025-08-10,2025-08-10,No,1223.37,Discharged to Home
+P-00185,18-35,Female,2025-06-01,Neurology,Outpatient,Hypertension,2025-06-01,2025-06-01,No,1317.3,Discharged to Home
+P-00171,65+,FEMALE,2025-05-29,Orthopaedics,Inpatient,Fracture,2025-05-29,2025-06-04,No,66717.37,Discharged to Home
+P-00305,36-50,Female,2025-06-28,Cardiology,Inpatient,Hypertension,2025-06-28,2025-07-03,No,50039.09,Referred Out
+P-00134,36-50,Male,2025-01-16,General Medicine,Inpatient,Acute Bronchitis,2025-01-16,2025-01-21,Yes,53012.21,Transferred
+P-00251,36-50,Female,2025-11-28,Cardiology,Inpatient,Asthma,2025-11-28,2025-12-01,No,37066.09,Referred Out
+P-00168,65+,Female,2025-02-23,Orthopaedics,Inpatient,Gastroenteritis,2025-02-23,2025-02-27,No,55806.94,Discharged to Home
+P-00235,65+,Female,2025-04-27,Oncology,Outpatient,Type 2 Diabetes,2025-04-27,2025-04-27,No,1481.99,Discharged to Home
+P-00222,36-50,Female,2026-04-05,Neurology,Inpatient,Chest Pain,2026-04-05,2026-04-10,No,59280.53,Discharged to Home
+P-00232,36-50,Female,22/04/2025,Emergency,Emergency,Acute Bronchitis,2025-04-22,2025-04-23,No,23951.44,Referred Out
+P-00343,18-35,Male,2025-02-14,Oncology,Emergency,Fracture,2025-02-14,2025-02-15,No,27721.72,Admitted
+P-00218,0-17,Female,2025-02-01,Cardiology,Outpatient,,2025-02-01,2025-02-01,No,2166.64,Discharged to Home
+P-00317,65+,MALE,2026-02-16,Emergency,Outpatient,Type 2 Diabetes,2026-02-16,2026-02-16,No,1417.3,Discharged to Home
+P-00226,51-65,Female,2026-03-31,Cardiology,Inpatient,,2026-03-31,2026-04-03,,41792.38,Referred Out
+P-00183,0-17,Other,2025-06-01,Cardiology,Inpatient,Asthma,2025-06-01,2025-06-04,No,43370.3,Transferred
+P-00171,51-65,Male,2025-11-29,Emergency,Inpatient,Fracture,2025-11-29,2025-12-06,No,58198.0,Discharged to Home
+P-00217,18-35,Male,2026-06-02,Pediatrics,Inpatient,Gastroenteritis,2026-06-02,2026-06-07,No,,Discharged to Home
+P-00126,51-65,Female,2025-04-28,Neurology,Outpatient,Acute Bronchitis,2025-04-28,2025-04-28,No,,Discharged to Home
+P-00211,18-35,Male,2026-04-08,Orthopaedics,Outpatient,Gastroenteritis,2026-04-08,2026-04-08,No,1101.65,Discharged to Home
+P-00187,51-65,Female,2026-04-10,Emergency,Outpatient,Gastroenteritis,2026-04-10,2026-04-10,No,1252.56,Discharged to Home
+P-00287,36-50,Male,2025-04-08,General Medicine,Inpatient,Gastroenteritis,2025-04-08,2025-04-14,No,69750.21,Discharged to Home
+P-00181,36-50,Female,2025-09-19,General Medicine,Outpatient,Asthma,2025-09-19,2025-09-19,No,963.13,Discharged to Home
+P-00276,51-65,Female,2026-05-01,Cardiology,Inpatient,Type 2 Diabetes,2026-05-01,2026-05-06,No,65366.37,Discharged to Home
+P-00313,18-35,Female,2025-03-29,Cardiology,Outpatient,Gastroenteritis,2025-03-29,2025-03-29,No,1062.15,Discharged to Home
+P-00125,0-17,Female,2026-01-17,Neurology,Outpatient,Asthma,2026-01-17,2026-01-17,No,1742.36,Discharged to Home
+P-00243,18-35,Female,2025-03-03,Pediatrics,Outpatient,Chest Pain,2025-03-03,2025-03-03,No,1638.78,Discharged to Home
+P-00272,18-35,Male,2025-05-06,Emergency,Outpatient,Chest Pain,2025-05-06,2025-05-06,No,1046.5,Discharged to Home
+P-00324,18-35,Female,10/03/2026,Neurology,Outpatient,Hypertension,2026-03-10,2026-03-10,No,1441.9,Discharged to Home
+P-00348,36-50,Female,2025-10-22,Pediatrics,Outpatient,,2025-10-22,2025-10-22,No,1417.76,Discharged to Home
+P-00191,65+,Male,2025-04-17,Pediatrics,Inpatient,Acute Bronchitis,2025-04-17,2025-04-22,No,66740.48,Referred Out
+P-00140,51-65,Female,2026-05-09,Orthopaedics,Inpatient,Type 2 Diabetes,2026-05-09,2026-05-14,No,68770.98,Referred Out
+P-00190,36-50,Male,2026-01-12,Cardiology,Outpatient,Fracture,2026-01-12,2026-01-12,No,1157.31,Discharged to Home
+P-00247,18-35,Male,2025-08-20,Neurology,Inpatient,Gastroenteritis,2025-08-20,2025-08-28,No,66844.66,Discharged to Home
+P-00317,18-35,Male,2025-01-27,Pediatrics,Inpatient,Fracture,2025-01-27,2025-02-02,Yes,58411.38,Discharged to Home
+P-00108,0-17,Female,2025-07-04,General Medicine,Outpatient,Fracture,2025-07-04,2025-07-04,No,,Discharged to Home
+P-00336,51-65,Male,2025-12-14,General Medicine,Outpatient,Hypertension,2025-12-14,2025-12-14,No,1269.99,Discharged to Home
+P-00147,36-50,Male,2025-05-27,Pediatrics,Inpatient,,2025-05-27,2025-05-29,No,,Referred Out
+P-00118,36-50,Female,2025-05-26,Oncology,Outpatient,Hypertension,2025-05-26,2025-05-26,No,1600.38,Discharged to Home
+P-00124,36-50,Female,2026-06-28,Orthopaedics,Outpatient,Gastroenteritis,2026-06-28,2026-06-28,No,1601.37,Discharged to Home
+P-00208,0-17,Female,2026-04-10,General Medicine,Inpatient,Asthma,2026-04-10,2026-04-13,No,49263.92,Discharged to Home
+P-00195,36-50,Male,2025-11-16,Oncology,Outpatient,Chest Pain,2025-11-16,2025-11-16,No,1892.16,Discharged to Home
+P-00299,51-65,Female,2025-03-28,Cardiology,Inpatient,Asthma,2025-03-28,2025-04-01,No,41993.22,Discharged to Home
+P-00141,18-35,Male,2025-02-20,Oncology,Outpatient,Type 2 Diabetes,2025-02-20,2025-02-20,No,1060.03,Discharged to Home
+P-00170,51-65,Male,2026-03-30,Oncology,Outpatient,Gastroenteritis,2026-03-30,2026-03-30,,1537.98,Discharged to Home
+P-00225,0-17,Male,2026-03-29,Emergency,Outpatient,Fracture,2026-03-29,2026-03-29,No,1368.07,Discharged to Home
+P-00156,18-35,Male,2026-06-09,Cardiology,Inpatient,Chest Pain,2026-06-09,2026-06-15,No,58918.57,Admitted
+P-00211,18-35,Male,2025-04-24,General Medicine,Emergency,Routine Checkup,2025-04-24,2025-04-25,No,18098.48,Discharged to Home
+P-00235,0-17,Female,2025-11-12,Cardiology,Outpatient,Acute Bronchitis,2025-11-12,2025-11-12,No,787.32,Discharged to Home
+P-00202,36-50,Female,2025-02-26,Cardiology,Outpatient,Acute Bronchitis,2025-02-26,2025-02-26,No,1414.66,Discharged to Home
+P-00178,18-35,Female,2025-08-05,Neurology,Outpatient,Asthma,2025-08-05,2025-08-05,No,575.85,Discharged to Home
+P-00296,0-17,Male,2025-09-19,General Medicine,Outpatient,Chest Pain,2025-09-19,2025-09-19,No,1886.7,Discharged to Home
+P-00131,18-35,Male,2025-01-08,Emergency,Inpatient,Gastroenteritis,2025-01-08,2025-01-19,No,107682.32,Discharged to Home
+P-00145,36-50,Other,13/05/2025,Emergency,Outpatient,Acute Bronchitis,2025-05-13,2025-05-13,No,872.89,Discharged to Home
+P-00229,51-65,Female,2025-12-29,Cardiology,Emergency,Gastroenteritis,2025-12-29,2025-12-31,,26202.89,Discharged to Home
+P-00321,18-35,Female,2025-02-13,Emergency,Inpatient,Hypertension,2025-02-13,2025-02-18,No,50175.07,Discharged to Home
+P-00218,65+,Male,2025-03-21,Neurology,Inpatient,Chest Pain,2025-03-21,2025-03-26,No,59351.88,Discharged to Home
+P-00248,0-17,Male,2026-03-16,Pediatrics,Outpatient,Gastroenteritis,2026-03-16,2026-03-16,No,1179.7,Discharged to Home
+P-00282,65+,Other,2026-03-04,General Medicine,Outpatient,Type 2 Diabetes,2026-03-04,2026-03-04,No,1122.72,Discharged to Home
+P-00204,36-50,Female,2025-01-22,General Medicine,Emergency,,2025-01-22,2025-01-24,No,31124.56,Discharged to Home
+P-00306,51-65,Male,2026-04-17,Neurology,Inpatient,Chest Pain,2026-04-17,2026-04-21,Yes,54107.05,Discharged to Home
+P-00123,0-17,Male,2026-03-24,Neurology,Outpatient,Type 2 Diabetes,2026-03-24,2026-03-24,No,1016.12,Discharged to Home
+P-00163,65+,Male,2026-03-23,Pediatrics,Emergency,Gastroenteritis,2026-03-23,2026-03-24,No,24422.31,Discharged to Home
+P-00235,18-35,Male,2025-03-22,Emergency,Emergency,Fracture,2025-03-22,2025-03-24,Yes,35719.78,Discharged to Home
+P-00291,51-65,Male,2025-12-14,Orthopaedics,Outpatient,Chest Pain,2025-12-14,2025-12-14,No,1493.16,Discharged to Home
+P-00300,18-35,Male,2025-06-22,Cardiology,Emergency,Type 2 Diabetes,2025-06-22,2025-06-22,No,13860.72,Discharged to Home
+P-00236,65+,Female,2026-06-07,Orthopaedics,Outpatient,Chest Pain,2026-06-07,2026-06-07,No,1502.86,Discharged to Home
+P-00190,18-35,Female,2025-06-01,Orthopaedics,Inpatient,Type 2 Diabetes,2025-06-01,2025-06-06,,62532.21,Discharged to Home
+P-00138,18-35,Female,2025-09-20,Orthopaedics,Outpatient,Asthma,2025-09-20,2025-09-20,No,1591.58,Discharged to Home
+P-00255,0-17,Female,2025-06-06,Neurology,Outpatient,Type 2 Diabetes,2025-06-06,2025-06-06,No,454.57,Discharged to Home
+P-00146,18-35,Male,2026-05-21,Emergency,Outpatient,Routine Checkup,2026-05-21,2026-05-21,No,1776.08,Discharged to Home
+P-00275,65+,Male,2025-11-27,Neurology,Outpatient,Chest Pain,2025-11-27,2025-11-27,No,1637.19,Discharged to Home
+P-00139,18-35,Female,2026-03-27,Cardiology,Inpatient,Routine Checkup,2026-03-27,2026-04-03,No,66011.81,Discharged to Home
+P-00214,51-65,Male,2025-11-07,Neurology,Inpatient,Fracture,2025-11-07,2025-11-11,No,55714.32,Discharged to Home
+P-00252,51-65,Female,2025-02-27,General Medicine,Outpatient,Type 2 Diabetes,2025-02-27,2025-02-27,No,2048.48,Discharged to Home
+P-00180,18-35,Female,2026-04-18,Emergency,Inpatient,Hypertension,2026-04-18,2026-04-28,No,110324.39,Discharged to Home
+P-00115,65+,Female,2026-01-13,Neurology,Inpatient,Fracture,2026-01-13,2026-01-19,No,59656.29,Discharged to Home
+P-00120,51-65,Male,2025-04-03,Pediatrics,Inpatient,Gastroenteritis,2025-04-03,2025-04-11,No,86833.15,Discharged to Home
+P-00219,65+,Male,2025-02-12,Emergency,Inpatient,Acute Bronchitis,2025-02-12,2025-02-17,No,64701.09,Discharged to Home
+P-00183,51-65,Male,2026-05-03,Pediatrics,Inpatient,Asthma,2026-05-03,2026-05-07,No,51059.91,Discharged to Home
+P-00346,36-50,Male,2025-03-05,Emergency,Outpatient,Type 2 Diabetes,2025-03-05,2025-03-05,No,1787.42,Discharged to Home
+P-00308,18-35,female,2025-12-18,Oncology,Outpatient,Type 2 Diabetes,2025-12-18,2025-12-18,No,819.72,Discharged to Home
+P-00230,0-17,Female,2025-06-26,Cardiology,Outpatient,Acute Bronchitis,2025-06-26,2025-06-26,No,1984.67,Discharged to Home
+P-00282,18-35,Male,2026-03-25,Emergency,Outpatient,Asthma,2026-03-25,2026-03-25,No,1119.9,Discharged to Home
+P-00194,65+,Female,2026-01-17,General Medicine,Inpatient,Gastroenteritis,2026-01-17,2026-01-22,No,55696.93,Expired
+P-00205,0-17,Female,2025-12-13,Oncology,Outpatient,Hypertension,2025-12-13,2025-12-13,No,766.04,Discharged to Home
+P-00303,65+,M,2025-12-09,Cardiology,Outpatient,Chest Pain,2025-12-09,2025-12-09,No,1661.57,Discharged to Home
+P-00125,36-50,Male,2026-01-31,General Medicine,Outpatient,Fracture,2026-01-31,2026-01-31,No,1712.34,Discharged to Home
+P-00286,18-35,Male,2025-06-03,General Medicine,Outpatient,Type 2 Diabetes,2025-06-03,2025-06-03,No,1027.35,Discharged to Home
+P-00250,51-65,Female,2025-05-25,General Medicine,Inpatient,Fracture,2025-05-25,2025-05-27,Yes,35470.32,Discharged to Home
+P-00348,0-17,Female,2026-02-06,Orthopaedics,Inpatient,,2026-02-06,2026-02-09,Yes,54585.47,Discharged to Home
+P-00180,36-50,Male,2026-01-21,Oncology,Outpatient,Chest Pain,2026-01-21,2026-01-21,No,948.11,Discharged to Home
+P-00309,36-50,Female,2025-05-11,Oncology,Emergency,Type 2 Diabetes,2025-05-11,2025-05-11,No,17747.81,Discharged to Home
+P-00266,51-65,Female,2026-03-10,Pediatrics,Outpatient,Chest Pain,2026-03-10,2026-03-10,No,1446.88,Discharged to Home
+P-00105,0-17,Female,2026-01-07,General Medicine,Outpatient,Asthma,2026-01-07,2026-01-07,No,1550.22,Discharged to Home
+P-00344,36-50,Female,2025-08-08,General Medicine,Outpatient,Routine Checkup,2025-08-08,2025-08-08,No,1328.23,Discharged to Home
+P-00150,51-65,Female,2025-08-20,Orthopaedics,Outpatient,Asthma,2025-08-20,2025-08-20,No,1341.76,Discharged to Home
+P-00120,0-17,Female,2025-10-30,Neurology,Emergency,Type 2 Diabetes,2025-10-30,2025-10-31,No,21889.76,Discharged to Home
+P-00230,51-65,Male,24/06/2026,Cardiology,Inpatient,Chest Pain,2026-06-24,2026-06-29,,62193.87,Discharged to Home
+P-00325,18-35,Male,2025-05-15,Pediatrics,Outpatient,Gastroenteritis,2025-05-15,2025-05-15,No,1548.78,Discharged to Home
+P-00140,18-35,Male,2025-06-16,Orthopaedics,Outpatient,Asthma,2025-06-16,2025-06-16,No,1588.72,Discharged to Home
+P-00285,51-65,Male,2026-03-25,Cardiology,Emergency,Gastroenteritis,2026-03-25,2026-03-27,No,31705.36,Transferred
+P-00194,65+,Female,2025-09-01,Emergency,Outpatient,Fracture,2025-09-01,2025-09-01,No,1845.96,Discharged to Home
+P-00293,51-65,Female,2026-04-05,Orthopaedics,Outpatient,Acute Bronchitis,2026-04-05,2026-04-05,,1588.47,Discharged to Home
+P-00180,36-50,Female,2026-04-26,Neurology,Inpatient,Acute Bronchitis,2026-04-26,2026-05-03,No,76730.32,Discharged to Home
+P-00195,36-50,Female,2026-03-28,Emergency,Emergency,Fracture,2026-03-28,2026-03-28,No,14939.37,Discharged to Home
+P-00300,36-50,Male,2026-01-27,Pediatrics,Outpatient,Gastroenteritis,2026-01-27,2026-01-27,No,1108.36,Discharged to Home
+P-00348,36-50,Female,2025-06-15,Neurology,Outpatient,Acute Bronchitis,2025-06-15,2025-06-15,No,1351.43,Discharged to Home
+P-00306,51-65,Male,22/05/2025,Neurology,Inpatient,Fracture,2025-05-22,2025-05-25,No,52570.28,Transferred
+P-00114,51-65,Female,2026-05-08,Neurology,Outpatient,Chest Pain,2026-05-08,2026-05-08,No,986.4,Discharged to Home
+P-00242,18-35,Male,2025-04-16,Oncology,Outpatient,Type 2 Diabetes,2025-04-16,2025-04-16,No,2382.18,Discharged to Home
+P-00173,18-35,Male,2025-03-27,Neurology,Inpatient,Asthma,2025-03-27,2025-04-03,Yes,79835.1,Transferred
+P-00170,0-17,Male,06/04/2026,Pediatrics,Inpatient,Asthma,2026-04-06,2026-04-14,No,79552.24,Discharged to Home
+P-00313,51-65,Male,2026-03-24,Cardiology,Outpatient,Acute Bronchitis,2026-03-24,2026-03-24,No,1025.77,Discharged to Home
+P-00310,18-35,Male,07/04/2026,General Medicine,Inpatient,Hypertension,2026-04-07,2026-04-11,No,48678.15,Discharged to Home
+P-00207,18-35,Female,2025-02-24,Emergency,Inpatient,Chest Pain,2025-02-24,2025-02-26,No,33561.21,Discharged to Home
+P-00161,18-35,Female,2026-01-31,Cardiology,Inpatient,Chest Pain,2026-01-31,2026-02-07,No,78114.21,Discharged to Home
+P-00158,36-50,Male,2025-01-29,General Medicine,Inpatient,Type 2 Diabetes,2025-01-29,2025-02-01,No,46690.77,Discharged to Home
+P-00315,36-50,Female,2025-12-10,Neurology,Outpatient,Asthma,2025-12-10,2025-12-10,No,450.0,Discharged to Home
+P-00136,0-17,Female,2025-02-09,General Medicine,Outpatient,Routine Checkup,2025-02-09,2025-02-09,,1440.85,Discharged to Home
+P-00279,36-50,Female,2025-05-23,Neurology,Inpatient,Routine Checkup,2025-05-23,2025-05-26,No,57833.74,Transferred
+P-00215,65+,Male,2025-01-06,Cardiology,Outpatient,Hypertension,2025-01-06,2025-01-06,No,1396.21,Discharged to Home
+P-00166,51-65,Male,2025-08-09,Neurology,Outpatient,Asthma,2025-08-09,2025-08-09,No,1069.99,Discharged to Home
+P-00241,36-50,Female,25/06/2026,Emergency,Emergency,Type 2 Diabetes,2026-06-25,2026-06-25,No,18277.66,Transferred
+P-00299,36-50,F,2025-10-23,Orthopaedics,Emergency,Fracture,2025-10-23,2025-10-23,No,,Discharged to Home
+P-00132,36-50,Other,2025-02-18,Orthopaedics,Inpatient,Gastroenteritis,2025-02-18,2025-02-22,No,49025.22,Discharged to Home
+P-00264,36-50,Female,2026-04-14,Cardiology,Inpatient,,2026-04-14,2026-04-16,No,41432.84,Discharged to Home
+P-00315,51-65,Female,2026-05-27,Pediatrics,Inpatient,Hypertension,2026-05-27,2026-06-02,No,80826.02,Discharged to Home
+P-00262,51-65,Female,2026-06-12,Pediatrics,Inpatient,Acute Bronchitis,2026-06-12,2026-06-19,No,71929.77,Discharged to Home
+P-00284,18-35,Male,28/05/2025,General Medicine,Inpatient,Gastroenteritis,2025-05-28,2025-06-01,No,61059.83,Discharged to Home
+P-00101,65+,Female,2025-12-28,Orthopaedics,Outpatient,Gastroenteritis,2025-12-28,2025-12-28,No,1427.79,Discharged to Home
+P-00148,36-50,Female,2025-03-29,Pediatrics,Inpatient,Chest Pain,2025-03-29,2025-04-05,,66904.97,Discharged to Home
+P-00118,51-65,Male,2026-06-23,Pediatrics,Inpatient,Hypertension,2026-06-23,2026-06-30,No,62935.84,Discharged to Home
+P-00200,18-35,Male,2026-04-27,Cardiology,Emergency,Gastroenteritis,2026-04-27,2026-04-27,No,11630.81,Discharged to Home
+P-00196,51-65,Male,2025-09-17,Oncology,Emergency,Hypertension,2025-09-17,2025-09-19,No,27672.7,Discharged to Home
+P-00192,36-50,Male,2025-03-11,General Medicine,Outpatient,Acute Bronchitis,2025-03-11,2025-03-11,No,1460.65,Discharged to Home
+P-00288,65+,Male,2025-04-17,Neurology,Inpatient,Chest Pain,2025-04-17,2025-04-22,No,,Discharged to Home
+P-00135,18-35,Female,2025-02-15,General Medicine,Outpatient,Chest Pain,2025-02-15,2025-02-15,No,1140.85,Discharged to Home
+P-00309,0-17,Female,2025-06-29,Neurology,Inpatient,Routine Checkup,2025-06-29,2025-07-04,No,61369.81,Discharged to Home
+P-00279,65+,Female,2026-05-06,Oncology,Outpatient,Asthma,2026-05-06,2026-05-06,No,1715.78,Discharged to Home
+P-00308,51-65,Male,2025-05-19,Cardiology,Outpatient,Routine Checkup,2025-05-19,2025-05-19,No,1596.27,Discharged to Home
+P-00110,65+,Male,2025-10-28,Orthopaedics,Inpatient,Hypertension,2025-10-28,2025-11-05,No,77193.69,Discharged to Home
+P-00303,51-65,Male,2025-07-24,Cardiology,Emergency,Chest Pain,2025-07-24,2025-07-24,No,22395.31,Discharged to Home
+P-00339,18-35,male,2025-11-14,Pediatrics,Inpatient,Gastroenteritis,2025-11-14,2025-11-21,No,78582.38,Discharged to Home
+P-00309,36-50,Female,30/04/2026,General Medicine,Inpatient,Hypertension,2026-04-30,2026-05-06,No,67897.42,Discharged to Home
+P-00293,36-50,Male,2025-07-15,General Medicine,Outpatient,Chest Pain,2025-07-15,2025-07-15,No,1278.44,Discharged to Home
+P-00321,0-17,Male,2025-02-18,Neurology,Outpatient,Chest Pain,2025-02-18,2025-02-18,No,1676.05,Discharged to Home
+P-00170,65+,Female,2025-05-08,Neurology,Outpatient,Chest Pain,2025-05-08,2025-05-08,No,1441.44,Discharged to Home
+P-00212,65+,Female,2026-02-14,Oncology,Outpatient,Routine Checkup,2026-02-14,2026-02-14,No,1036.56,Discharged to Home
+P-00330,51-65,Other,2026-01-31,General Medicine,Outpatient,Asthma,2026-01-31,2026-01-31,No,1698.6,Discharged to Home
+P-00228,65+,Female,2026-05-25,General Medicine,Emergency,Fracture,2026-05-25,2026-05-26,No,21861.53,Discharged to Home
+P-00306,65+,Female,2025-03-26,Oncology,Emergency,Gastroenteritis,2025-03-26,2025-03-28,No,24803.8,Discharged to Home
+P-00121,0-17,Male,2026-03-17,Pediatrics,Outpatient,Asthma,2026-03-17,2026-03-17,No,744.54,Discharged to Home
+P-00240,0-17,Male,2025-10-28,General Medicine,Outpatient,Type 2 Diabetes,2025-10-28,2025-10-28,No,,Discharged to Home
+P-00121,65+,Female,2025-12-02,Oncology,Emergency,Fracture,2025-12-02,2025-12-03,No,20355.57,Discharged to Home
+P-00179,18-35,Male,2026-04-02,Pediatrics,Outpatient,Gastroenteritis,2026-04-02,2026-04-02,No,,Discharged to Home
+P-00143,18-35,Female,2026-03-31,General Medicine,Outpatient,Routine Checkup,2026-03-31,2026-03-31,No,1558.26,Discharged to Home
+P-00111,18-35,Male,2025-12-28,Pediatrics,Emergency,Gastroenteritis,2025-12-28,2025-12-28,No,16549.02,Discharged to Home
+P-00171,18-35,Female,2025-02-28,Cardiology,Inpatient,Gastroenteritis,2025-02-28,2025-03-04,No,53284.02,Discharged to Home
+P-00194,36-50,Male,2026-06-10,Neurology,Inpatient,Asthma,2026-06-10,2026-06-13,No,35178.15,Discharged to Home
+P-00344,51-65,Female,2025-02-01,Orthopaedics,Emergency,Routine Checkup,2025-02-01,2025-02-01,No,17523.91,Discharged to Home
+P-00109,36-50,FEMALE,2025-05-10,Cardiology,Outpatient,Acute Bronchitis,2025-05-10,2025-05-10,No,1645.81,Discharged to Home
+P-00300,36-50,F,2026-01-11,General Medicine,Outpatient,Gastroenteritis,2026-01-11,2026-01-11,No,1254.41,Discharged to Home
+P-00344,18-35,Male,2025-02-03,Pediatrics,Inpatient,Asthma,2025-02-03,2025-02-07,No,61908.24,Discharged to Home
+P-00282,18-35,Male,2026-03-25,Emergency,Outpatient,Asthma,2026-03-25,2026-03-25,No,1119.9,Discharged to Home
+P-00195,36-50,Male,2025-11-16,Oncology,Outpatient,Chest Pain,2025-11-16,2025-11-16,No,1892.16,Discharged to Home
+P-00282,36-50,Male,2025-05-10,General Medicine,Outpatient,Hypertension,2025-05-10,2025-05-10,No,1053.56,Discharged to Home
+P-00138,18-35,Female,2025-09-20,Orthopaedics,Outpatient,Asthma,2025-09-20,2025-09-20,No,1591.58,Discharged to Home
+P-00198,0-17,Male,2026-01-03,Pediatrics,Outpatient,Fracture,2026-01-03,2026-01-03,No,1118.05,Discharged to Home
+P-00232,36-50,Female,22/04/2025,Emergency,Emergency,Acute Bronchitis,2025-04-22,2025-04-23,No,23951.44,Referred Out
+P-00322,51-65,Male,2025-03-13,General Medicine,Inpatient,Gastroenteritis,2025-03-13,2025-03-19,No,58621.1,Discharged to Home
+P-00310,36-50,Female,2026-04-17,General Medicine,Emergency,Fracture,2026-04-17,2026-04-18,No,29087.09,Discharged to Home
+P-00125,0-17,Female,2026-01-17,Neurology,Outpatient,Asthma,2026-01-17,2026-01-17,No,1742.36,Discharged to Home
+P-00140,51-65,female,2025-06-13,Neurology,Outpatient,Gastroenteritis,2025-06-13,2025-06-13,No,1469.4,Discharged to Home
+P-00228,65+,Female,2026-05-25,General Medicine,Emergency,Fracture,2026-05-25,2026-05-26,No,21861.53,Discharged to Home
+P-00293,36-50,Male,2025-07-15,General Medicine,Outpatient,Chest Pain,2025-07-15,2025-07-15,No,1278.44,Discharged to Home
+P-00150,51-65,Female,2025-08-20,Orthopaedics,Outpatient,Asthma,2025-08-20,2025-08-20,No,1341.76,Discharged to Home
+P-00292,51-65,Female,2025-02-23,General Medicine,Outpatient,,2025-02-23,2025-02-23,No,1597.92,Discharged to Home
+P-00133,51-65,Male,2026-05-02,Pediatrics,Emergency,Asthma,2026-05-02,2026-05-03,No,23917.44,Discharged to Home
